@@ -1,5 +1,3 @@
-# Events
-
 listing of relevant and cool events
 
 ## February
