@@ -12,3 +12,9 @@ There are [live performances](https://pioneerworks.org/programs/four-simultaneou
 ### Feb 10, 3-5pm
 Survival Research Labs closing at Marlborough Contemporary Gallery in Chelsea
 
+## March
+
+### March 7
+[Art, Activism and Algorithms](http://ima-mfa.hunter.cuny.edu/?upcoming-event=another-test-upcoming-event)  
+Hunter Lang Auditorium 
+
