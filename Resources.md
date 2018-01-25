@@ -8,10 +8,13 @@
 * [p5.js Video Tutorials with Dan Shiffman](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 
 ## Suppliers
+### Electronics
 * [Adafruit](https://www.adafruit.com/)
 * [Sparkfun](https://www.sparkfun.com/)
 * [Tinkersphere](http://tinkersphere.com/) - local supplier
 * [Digikey](https://www.digikey.com/) - wholesale electronics
+### Mechanical
+* [McMaster-Carr](https://www.mcmaster.com/)
 
 ## Misc
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
