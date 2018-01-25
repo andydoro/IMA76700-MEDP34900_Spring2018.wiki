@@ -1,4 +1,4 @@
-listing of relevant and cool events
+listing of relevant and interesting events and exhibitions
 
 ## February
 
