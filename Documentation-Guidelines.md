@@ -6,10 +6,10 @@ You should get more technical as you go into the details of your project. For ex
 
 ## The Final Product
 * What is it? What does it do?
-  * Required: Include photos, videos, screen captures, etc. If it's interactive, show the interaction with a video.
+  * Include photos, videos, screen captures, etc. If it's interactive, show the interaction with a video.
   * How does it work?
-    * Required: Include your circuit, technical diagrams, code, etc.
-    * Code should be well-commented.
+    * Include your circuit, technical diagrams, code, etc.
+    * Code must be well-commented.
 
 ## Process
 * Document your project as you go, from start to finish.
