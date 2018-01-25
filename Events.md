@@ -7,7 +7,7 @@ listing of interesting and relevant events and exhibitions
 There are [live performances](https://pioneerworks.org/programs/four-simultaneous-soloists/) as well, on Feb 2, Feb 16 and Mar 2
 
 ### until March 25
-[Erwin Redl](https://www.madisonsquarepark.org/mad-sq-art/erwin-redl) light installation Madison Square Park
+[Erwin Redl](https://www.madisonsquarepark.org/mad-sq-art/erwin-redl) light installation in Madison Square Park
 
 ### Feb 8, 8-9pm
 [Elico Suzuki](http://suzueri.org/) performing at Black Box Gallery (Hunter North room 543)
