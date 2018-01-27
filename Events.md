@@ -2,6 +2,14 @@ listing of interesting and relevant events and exhibitions
 
 ## February
 
+### Feb 1, 7pm
+[Art for the Offline Internet: El Paquete Semanal on The Download](https://www.newmuseum.org/calendar/view/1301/art-for-the-offline-internet)  
+artist talk about Cuba's Paquete, or offline internet  
+
+you can also see their exhibit at Queens Museum until Feb 18
+[(SEPT) [By WeistSiréPC]™](http://www.queensmuseum.org/2017/01/julia-weist) 
+
+
 ### until March 11
 [Anthony McCall, Solid Light Works](https://pioneerworks.org/exhibitions/anthony-mccall-solid-light-works/) at Pioneer Works in Red Hook  
 There are [live performances](https://pioneerworks.org/programs/four-simultaneous-soloists/) as well, on Feb 2, Feb 16 and Mar 2
