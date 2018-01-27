@@ -6,7 +6,7 @@ listing of interesting and relevant events and exhibitions
 [Art for the Offline Internet: El Paquete Semanal on The Download](https://www.newmuseum.org/calendar/view/1301/art-for-the-offline-internet)  
 artist talk about Cuba's Paquete, or offline internet  
 
-you can also see their exhibit at Queens Museum until Feb 18
+you can also see their exhibit at Queens Museum until Feb 18  
 [(SEPT) [By WeistSiréPC]™](http://www.queensmuseum.org/2017/01/julia-weist) 
 
 
