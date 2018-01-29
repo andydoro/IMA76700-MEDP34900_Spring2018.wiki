@@ -7,8 +7,7 @@ listing of interesting and relevant events and exhibitions
 artist talk about Cuba's Paquete, or offline internet  
 
 you can also see their exhibit at Queens Museum until Feb 18  
-[(SEPT) [By WeistSiréPC]™](http://www.queensmuseum.org/2017/01/julia-weist) 
-
+[(SEPT) [By WeistSiréPC]™](http://www.queensmuseum.org/2017/01/julia-weist) - bring a flash drive or hard drive to download some of the 150GB of content.
 
 ### until March 11
 [Anthony McCall, Solid Light Works](https://pioneerworks.org/exhibitions/anthony-mccall-solid-light-works/) at Pioneer Works in Red Hook  
