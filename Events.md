@@ -17,10 +17,11 @@ There are [live performances](https://pioneerworks.org/programs/four-simultaneou
 [Erwin Redl](https://www.madisonsquarepark.org/mad-sq-art/erwin-redl) light installation in Madison Square Park
 
 ### Feb 8, 8-9pm
-[Elico Suzuki](http://suzueri.org/) performing at Black Box Gallery (Hunter North room 543)
+[Elico Suzuki](http://fm.hunter.cuny.edu/installation-and-performance-by-artist-elico-suzuki/) performing at Black Box Gallery (Hunter North room 543)  
+[http://suzueri.org/](http://suzueri.org/)
 
 ### Feb 10, 3-5pm
-Survival Research Labs closing at Marlborough Contemporary Gallery in Chelsea
+[Survival Research Labs](http://www.srl.org/) closing at Marlborough Contemporary Gallery in Chelsea
 
 ## March
 
