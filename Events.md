@@ -25,7 +25,7 @@ There are [live performances](https://pioneerworks.org/programs/four-simultaneou
 
 ## March
 
-### March 7
+### March 7, 6.30pm
 [Art, Activism and Algorithms](http://ima-mfa.hunter.cuny.edu/?upcoming-event=another-test-upcoming-event)  
 Hunter Lang Auditorium 
 
