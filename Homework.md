@@ -6,7 +6,7 @@
   * [Design Noir](http://ryanraffa.com/parsons/2010_fall/thesis/readings/design-noir-resized.pdf) Section 01 by Dunne & Raby
 * TO DO
   * create an account on Github if you haven't already
-    * make an edit to this wiki page
+    * make an edit to this wiki page, adding your name below
   * send me an email with your preferred email for the class
   * install [Arduino IDE](https://www.arduino.cc/en/Main/Software)
 * WRITE
