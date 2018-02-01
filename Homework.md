@@ -17,5 +17,3 @@
 ### Your Homework
 
 * Andy -  
-
-Hello World
