@@ -1,7 +1,7 @@
 ## Week 1
 
 * BUY
-  * Arduino starter kit - order early! [Tinkersphere](http://tinkersphere.com/boards/1443-ardx-arduino-kit-nyc.html) has them for purchase in store in the East Village or order [this inexpensive kit](https://www.amazon.com/Elegoo-Project-Starter-Tutorial-Arduino/dp/B01D8KOZF4/) from Amazon
+  * Arduino starter kit - order early! [Tinkersphere](http://tinkersphere.com/boards/1443-ardx-arduino-kit-nyc.html) has **ARDX Arduino kits** for purchase in store in the East Village or order [this inexpensive kit](https://www.amazon.com/Elegoo-Project-Starter-Tutorial-Arduino/dp/B01D8KOZF4/) from Amazon
 * READ
   * [Design Noir](http://ryanraffa.com/parsons/2010_fall/thesis/readings/design-noir-resized.pdf) Section 01 by Dunne & Raby
 * TO DO
