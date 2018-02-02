@@ -20,6 +20,9 @@ you can also see their exhibit at Queens Museum until Feb 18
 There are [live performances](https://pioneerworks.org/programs/four-simultaneous-soloists/) as well, on Feb 2, Feb 16 and Mar 2
 
 ### until March 25
+[Experiments in Electrostatics: Photocopy Art 1966-1986](http://whitney.org/Exhibitions/ExperimentsInElectrostatics) at the Whitney Museum
+
+### until March 25
 [Erwin Redl](https://www.madisonsquarepark.org/mad-sq-art/erwin-redl) light installation in Madison Square Park
 
 ### Feb 8, 8-9pm
