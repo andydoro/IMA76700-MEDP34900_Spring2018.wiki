@@ -7,7 +7,7 @@
 * TO DO
   * create an account on Github if you haven't already
     * make an edit to this wiki page, adding your name below
-  * send me an email with your preferred email for the class
+  * [fill out this survey](https://goo.gl/forms/G3quSkjGZqHqXESL2) so I can get your email and Github usernames
   * install [Arduino IDE](https://www.arduino.cc/en/Main/Software)
   * bring in your Arduino kits!
 
