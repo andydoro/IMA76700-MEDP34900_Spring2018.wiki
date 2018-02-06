@@ -12,6 +12,7 @@
 * [Adafruit](https://www.adafruit.com/)
 * [Sparkfun](https://www.sparkfun.com/)
 * [Tinkersphere](http://tinkersphere.com/) - local supplier
+* [Leeds Radio](http://www.leedsradio.com/) - electronics store in the Bronx
 * [Digikey](https://www.digikey.com/) - wholesale electronics
 ### Mechanical
 * [McMaster-Carr](https://www.mcmaster.com/)
