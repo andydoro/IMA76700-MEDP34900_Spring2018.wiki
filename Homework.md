@@ -32,7 +32,7 @@
 ### Your Homework
 
 * Andy - [my response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Andy's-response) 
-* Sarah -
+* Sarah - [Reading Response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Sarah's-Reading-Response)
 * Geetram - [Homework 1](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram---Homework-1)
 * George -
 * Lyle -
