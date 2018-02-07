@@ -9,7 +9,9 @@
 
 * TO DO
   * Follow [CIRC01](https://learn.adafruit.com/experimenters-guide-for-metro/circ01-intro)
-  * Using [Knightrider](https://www.youtube.com/watch?v=oNyXYPhnUIs) as your inspiration, create your own flashing LED pattern using 3 to 8 LEDs, digitalWrite and delay. [Document your work well](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Documentation-Guidelines) with a video and post your [well-commented code](https://www.arduino.cc/en/Reference/StyleGuide) on Github.
+  * Using [Knightrider](https://www.youtube.com/watch?v=oNyXYPhnUIs) as your inspiration, create your own flashing LED pattern using 3 to 8 LEDs, digitalWrite and delay. [Document your work well](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Documentation-Guidelines) with a video and post your [well-commented code](https://www.arduino.cc/en/Reference/StyleGuide) on Github with a link below.
+
+### Your Homework 
 
 ## Week 1
 
