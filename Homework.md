@@ -1,3 +1,16 @@
+## Week 2
+
+* READ
+  * Bret Victor - [A Brief Rant on the Future of Interaction Design](http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/)
+  * [Metro Experimenter's Guide] - Intro and [CIRC01: Blinking LED](https://learn.adafruit.com/experimenters-guide-for-metro/circ01-intro)
+
+* WATCH
+  * [Digital Output Video Tutorial](https://vimeo.com/album/2801639/video/86534049)
+
+* TO DO
+  * Follow [CIRC01](https://learn.adafruit.com/experimenters-guide-for-metro/circ01-intro)
+  * Using [Knightrider](https://www.youtube.com/watch?v=oNyXYPhnUIs) as your inspiration, create your own flashing LED pattern using 3 to 8 LEDs, digitalWrite and delay. [Document your work well](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Documentation-Guidelines) with a video and post your [well-commented code](https://www.arduino.cc/en/Reference/StyleGuide) on Github.
+
 ## Week 1
 
 * BUY
