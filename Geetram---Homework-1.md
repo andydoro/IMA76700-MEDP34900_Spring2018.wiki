@@ -1,10 +1,4 @@
-<!DOCTYPE HTML>
-<html>  
-<body>  
-   
-
-<h1>Geetram Hitnarine:
-Homework #1</h1>
+<h1>Review of "Design Noir: Section 1</h1>
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Section one of "Design Noir" is an interesting article in that it forces the reader to think deeply about both the physical and abstract interactions that we have with technology daily. One of the authors main concerns is about the change technology has brought up the lives of humans and how it has forced them to continuously push boundaries. Our technological devices have become integrated into the various activities we do on an everyday basis. Without them we lack efficiency and can often be helpless. This dependency has forced many to modify devices and inventions to gain the upper hand or to suit their specific niche. The person with the latest gadget, the better software, and the faster processor (just few of the many examples) has an advantage, and that by itself has become an obsession. We no longer restrict our thoughts about the specific job a device was designed for. Rather, we say to ourselves "What else can I do with this thing if I was to tweak its specs".
