@@ -38,3 +38,4 @@
 * Lyle -
 * Bhurin - [my response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead's-Response)
 * Malik - 
+* Yuie - 
