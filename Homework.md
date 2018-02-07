@@ -34,7 +34,7 @@
 * Andy - [my response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Andy's-response) 
 * Sarah - [Reading Response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Sarah's-Reading-Response)
 * Geetram - [Homework 1](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram---Homework-1)
-* George -
+* George - [Reading Response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-Reading-Response)
 * Lyle - [Response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Lyle-Homework-Response)
 * Bhurin - [Response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead's-Response)
 * Malik - 
