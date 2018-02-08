@@ -3,6 +3,7 @@
 * READ
   * Bret Victor - [A Brief Rant on the Future of Interaction Design](http://worrydream.com/ABriefRantOnTheFutureOfInteractionDesign/)
   * [Metro Experimenter's Guide](https://learn.adafruit.com/experimenters-guide-for-metro) - [Intro](https://learn.adafruit.com/experimenters-guide-for-metro/intro) and [CIRC01: Blinking LED](https://learn.adafruit.com/experimenters-guide-for-metro/circ01-intro)
+  * [Ladyada's Learn Arduino](https://learn.adafruit.com/series/ladyadas-learn-arduino) - read #0, #1, and #2
 
 * WATCH
   * [Digital Output Video Tutorial](https://vimeo.com/album/2801639/video/86534049)
