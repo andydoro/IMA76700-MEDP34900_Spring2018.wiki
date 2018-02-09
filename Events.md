@@ -18,6 +18,9 @@ you can also see their exhibit at Queens Museum until Feb 18
 ### until February 15
 [.Zip:Unzip the Future 释放未来](http://www.3ldnyc.org/what-s-happening.html) - immersive art show in Lower Manhattan
 
+### until February 25
+[Sonic Arcade: Shaping Space with Sound](http://madmuseum.org/sonic-arcade-shaping-space-with-sound) at Museum of Art and Design at Columbus Circle - "multi-component exhibition featuring interactive installations, immersive environments, and performing objects that explore how the ephemeral and abstract nature of sound is made material"
+
 ### until March 11
 [Anthony McCall, Solid Light Works](https://pioneerworks.org/exhibitions/anthony-mccall-solid-light-works/) at Pioneer Works in Red Hook  
 There are [live performances](https://pioneerworks.org/programs/four-simultaneous-soloists/) as well, on Feb 2, Feb 16 and Mar 2
