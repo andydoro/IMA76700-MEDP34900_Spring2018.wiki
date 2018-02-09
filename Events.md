@@ -16,10 +16,12 @@ you can also see their exhibit at Queens Museum until Feb 18
 [(SEPT) [By WeistSiréPC]™](http://www.queensmuseum.org/2017/01/julia-weist) - bring a flash drive or hard drive to download some of the 150GB of content.
 
 ### until February 15
-[.Zip:Unzip the Future 释放未来](http://www.3ldnyc.org/what-s-happening.html) - immersive art show in Lower Manhattan
+[.Zip:Unzip the Future 释放未来](http://www.3ldnyc.org/what-s-happening.html)    
+immersive art show by Chinese artists at 3 Legged Dog in Lower Manhattan
 
 ### until February 25
-[Sonic Arcade: Shaping Space with Sound](http://madmuseum.org/sonic-arcade-shaping-space-with-sound) at Museum of Art and Design at Columbus Circle - "multi-component exhibition featuring interactive installations, immersive environments, and performing objects that explore how the ephemeral and abstract nature of sound is made material"
+[Sonic Arcade: Shaping Space with Sound](http://madmuseum.org/sonic-arcade-shaping-space-with-sound) at Museum of Art and Design at Columbus Circle   
+"multi-component exhibition featuring interactive installations, immersive environments, and performing objects that explore how the ephemeral and abstract nature of sound is made material"
 
 ### until March 11
 [Anthony McCall, Solid Light Works](https://pioneerworks.org/exhibitions/anthony-mccall-solid-light-works/) at Pioneer Works in Red Hook  
