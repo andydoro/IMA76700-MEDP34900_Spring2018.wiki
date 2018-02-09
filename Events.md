@@ -15,6 +15,9 @@ artist talk about Cuba's Paquete, or offline internet
 you can also see their exhibit at Queens Museum until Feb 18  
 [(SEPT) [By WeistSiréPC]™](http://www.queensmuseum.org/2017/01/julia-weist) - bring a flash drive or hard drive to download some of the 150GB of content.
 
+### until February 15
+[.Zip:Unzip the Future 释放未来](http://www.3ldnyc.org/what-s-happening.html) - immersive art show in Lower Manhattan
+
 ### until March 11
 [Anthony McCall, Solid Light Works](https://pioneerworks.org/exhibitions/anthony-mccall-solid-light-works/) at Pioneer Works in Red Hook  
 There are [live performances](https://pioneerworks.org/programs/four-simultaneous-soloists/) as well, on Feb 2, Feb 16 and Mar 2
