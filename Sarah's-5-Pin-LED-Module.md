@@ -1,4 +1,4 @@
-Here's my code for a simple 5-pin light-up pattern. I attempted to make it shorter and cleaner through creating functions rather than making manual settings for each pin, but it unfortunately resulted in many scrapped attempts. If I manage to figure it out, I'll place the improved code under this one.
+Here's my code for a simple 5-pin light-up pattern. I attempted to make it shorter and cleaner through creating functions rather than making manual settings for each pin, but it unfortunately resulted in many scrapped attempts. If I manage to figure it out, I'll place the improved code under this one. [Video can be found [here](https://vimeo.com/255290973).]
 
 ``` c++
 //categorizing the LED pins by color and where they're located on the microcontroller.
@@ -171,5 +171,3 @@ void loop() {
   }
 }
 ```
-
-Video to be added.
