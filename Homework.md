@@ -18,7 +18,7 @@
 * Yuie - [Led test](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Yuie-Week-2-Led-Test)
 * Sarah - [5-pin LED Module](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Sarah's-5-pin-LED-Module)
 * Lyle - [LEDs](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/LED-Assignment)
-* Bhurin - [LED]
+* Bhurin - [LED](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-2)
 
 ## Week 1
 
