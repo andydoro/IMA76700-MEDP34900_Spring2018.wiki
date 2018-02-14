@@ -1,4 +1,3 @@
-#Geetram's LED code
 
 ```c++
 
