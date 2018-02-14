@@ -23,6 +23,7 @@
 * Geetram - [LED] (https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram-LED-code-Homework-2)
           - [link to video of lights working] (https://www.youtube.com/watch?v=xm0RekMA2GI)
 * Monica - [LED Homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica's-Homework-1-LED)
+* George - [LED Test](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-LED-Test-Code-and-Video)
 
 ## Week 1
 
