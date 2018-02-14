@@ -8,6 +8,7 @@ void setup() {
   //3=blue light
   //4=white light
   //each light is connected the respective slot on the micro-controller
+
   pinMode(2, OUTPUT);//red
   pinMode(3, OUTPUT);//blue
   pinMode(4, OUTPUT);//white
