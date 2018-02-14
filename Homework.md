@@ -1,3 +1,17 @@
+## Week 3
+
+* READ:
+
+  * [Making Interactive Art: Set the Stage, Then Shut Up and Listen](http://www.tigoe.com/blog/category/physicalcomputing/405/)
+
+  * [State Change Detection](https://www.arduino.cc/en/Tutorial/StateChangeDetection)
+
+  * [Analog Input](https://itp.nyu.edu/physcomp/lessons/microcontrollers/analog-input/)
+
+
+* TO DO:
+  * create a project on the Arduino that responds to user input
+
 ## Week 2
 
 * READ
@@ -19,9 +33,9 @@
 * Sarah - [5-pin LED Module](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Sarah's-5-pin-LED-Module)
 * Lyle - [LEDs](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/LED-Assignment)
 * Bhurin - [LED](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-2)
-* Nicky - [LED] (https://github.com/nynz/arduino-coursework/blob/master/HW%20%232%20:%20KnightRider%20LED)
-* Geetram - [LED] (https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram-LED-code-Homework-2)
-          - [link to video of lights working] (https://www.youtube.com/watch?v=xm0RekMA2GI)
+* Nicky - [LED](https://github.com/nynz/arduino-coursework/blob/master/HW%20%232%20:%20KnightRider%20LED)
+* Geetram - [LED](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram-LED-code-Homework-2)
+          - [link to video of lights working](https://www.youtube.com/watch?v=xm0RekMA2GI)
 * Monica - [LED Homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica's-Homework-1-LED)
 * George - [LED Test](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-LED-Test-Code-and-Video)
 
