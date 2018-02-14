@@ -22,6 +22,7 @@
 * Nicky - [LED] (https://github.com/nynz/arduino-coursework/blob/master/HW%20%232%20:%20KnightRider%20LED)
 * Geetram - [LED] (https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram-LED-code-Homework-2)
           - [link to video of lights working] (https://www.youtube.com/watch?v=xm0RekMA2GI)
+* Monica - [LED Homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018.wiki.git)
 
 ## Week 1
 
