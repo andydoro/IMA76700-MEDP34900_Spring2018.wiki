@@ -38,6 +38,7 @@
           - [link to video of lights working](https://www.youtube.com/watch?v=xm0RekMA2GI)
 * Monica - [LED Homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica's-Homework-1-LED)
 * George - [LED Test](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-LED-Test-Code-and-Video)
+* James - [LED](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/JamesKogan_HW2)
 
 ## Week 1
 
