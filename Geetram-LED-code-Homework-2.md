@@ -2,7 +2,7 @@
 ```c++
 
 void setup() {
-   // put your setup code here, to run once:
+  // put your setup code here, to run once:
   // Three lights will be used, 2,3,and 4, 
   //2=red light
   //3=blue light
