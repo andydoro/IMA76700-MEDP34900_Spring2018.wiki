@@ -19,6 +19,7 @@
 * Sarah - [5-pin LED Module](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Sarah's-5-pin-LED-Module)
 * Lyle - [LEDs](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/LED-Assignment)
 * Bhurin - [LED](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-2)
+* Nicky - [LED] (https://github.com/nynz/arduino-coursework/blob/master/HW%20%232%20:%20KnightRider%20LED)
 
 ## Week 1
 
