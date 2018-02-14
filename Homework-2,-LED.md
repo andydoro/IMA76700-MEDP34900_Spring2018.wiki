@@ -2,9 +2,8 @@
 
 int ledPins[] = {5,6,9,10,11}; //an array that designates the LED pins that are being spoken to
 
-
 void setup() {
-    //give every pin connected to an a variable-name and declare it an output
+//give every pin connected to an a variable-name and declare it an output
   for(int i = 0; i < 5; i++) 
 //assign a value to each LED, starting with O 
 //and going up by 1 till the final value of an i that is less than 5 is reached. 
@@ -13,7 +12,8 @@ void setup() {
    }
  
 }
-//the repeating function, LEDs lighting up in one direction and returning back to the starting point
+//the repeating function, LEDs lighting up in one 
+//direction and returning back to the starting point
 void loop() {
   digitalWrite(ledPins[0],HIGH); // turns on LED 0
   delay(100);
