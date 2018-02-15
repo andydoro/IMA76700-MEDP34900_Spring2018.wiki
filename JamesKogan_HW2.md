@@ -1,8 +1,7 @@
 https://create.arduino.cc/editor/jmskogan/137239db-bd27-43b1-806f-b580d8f3f202/preview
-
+```
 int ledPins[] = {5,6,9,10,11}; //an array that designates the LED pins that are being spoken to
 
-```
 void setup() {
     //give every pin connected to an a variable-name and declare it an output
   for(int i = 0; i < 5; i++) //assign a value to each LED, starting with O 
