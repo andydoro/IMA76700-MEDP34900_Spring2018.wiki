@@ -70,7 +70,7 @@
 * Nicky -
 * James - [Reading Reponse](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/JamesKogan_ReadingResponse-1)
 * Monica- [Response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica)
-* Jeany - https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/my-response 
+* Jeany - [response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/my-response)
 * Zhi- [Response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Zhi's-response)
 * Jake - [Homework 1](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Homework-1)
 * Jason - [response](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Jason's-response)
