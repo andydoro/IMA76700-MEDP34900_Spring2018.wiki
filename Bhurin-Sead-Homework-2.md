@@ -1,6 +1,6 @@
 [Homework 2 Video](https://youtu.be/HiXfTM2gLfw)
 
-```
+```C++
 int ledPins[] = {3,5,6,9,10,11};
 int fadeAmount = 5;
 int fadeAmount2 = 25;
