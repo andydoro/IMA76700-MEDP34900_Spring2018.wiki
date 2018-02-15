@@ -1,5 +1,5 @@
--# LED Code:
-+``
+LED Code:
+`
  
 
 -//Global Variables in an array 
@@ -192,9 +192,9 @@
 -}
 -
 -
--```
+-`
 -
 -
--(https://www.youtube.com/watch?v=QHGAE7Rz61c&feature=youtu.be)
+
 
 [Leds](https://www.youtube.com/watch?v=QHGAE7Rz61c)
