@@ -9,7 +9,7 @@
 * [CODE from in class](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/code-from-week3-in-class)
 
 * TO DO:
-  * create a project on the Arduino that responds to user input
+  * create a project on the Arduino that responds to user input - ***bring in your projects!***
 
 
 ## Week 2
