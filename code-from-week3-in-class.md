@@ -1,40 +1,39 @@
+```c++
+int potPin = 0;  
+int ledPin = 9;  
+int brightness = 0;  
+int potReading;  
 
-int potPin = 0;
-int ledPin = 9;
-int brightness = 0;
+void setup() {  
+  // put your setup code here, to run once:  
+  pinMode(ledPin, OUTPUT);  
+  //pinMode(potPin, INPUT);  
+  
+  //digitalWrite(ledPin, LOW);  
+  Serial.begin(9600);  
+}  
 
-int potReading;
-
-void setup() {
-  // put your setup code here, to run once:
-  pinMode(ledPin, OUTPUT);
-  //pinMode(potPin, INPUT);
-
-  //digitalWrite(ledPin, LOW);
-  Serial.begin(9600);
-}
-
-void loop() {
+void loop() {  
   // put your main code here, to run repeatedly:
 
-  potReading = analogRead(potPin);
+  potReading = analogRead(potPin);  
 
-  brightness = potReading / 4;
+  brightness = potReading / 4;  
 
-  analogWrite(ledPin, brightness);
+  analogWrite(ledPin, brightness);  
 
-  Serial.print("raw: ");
-  Serial.println(potReading);
-  Serial.println(brightness);
-  delay(200);
+  Serial.print("raw: ");  
+  Serial.println(potReading);  
+  Serial.println(brightness);  
+  delay(200);  
 
 
   // blink LED
   /*
-    digitalWrite(13, HIGH); // turn LED on
-    delay(100); // wait
-    digitalWrite(13, LOW); // turn LED off
-    delay(100)
+    digitalWrite(13, HIGH); // turn LED on  
+    delay(100); // wait  
+    digitalWrite(13, LOW); // turn LED off  
+    delay(100);   
 
   */
   /*
