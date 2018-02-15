@@ -1,10 +1,10 @@
 ## Week 3
 
 * READ:
-
   * [Making Interactive Art: Set the Stage, Then Shut Up and Listen](http://www.tigoe.com/blog/category/physicalcomputing/405/)
   * [State Change Detection](https://www.arduino.cc/en/Tutorial/StateChangeDetection)
   * [Analog Input](https://itp.nyu.edu/physcomp/lessons/microcontrollers/analog-input/)
+  * [Analog Read Serial](https://www.arduino.cc/en/Tutorial/AnalogReadSerial)
 
 
 * TO DO:
