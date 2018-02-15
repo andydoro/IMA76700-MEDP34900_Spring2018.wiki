@@ -1,7 +1,7 @@
 -# LED Code:
 +``
  
--```c++
+
 -//Global Variables in an array 
 -// The array is designed to save space and time
 -//in this case for naming the LEDs
