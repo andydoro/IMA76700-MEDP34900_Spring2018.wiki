@@ -6,11 +6,11 @@
   * [Analog Input](https://itp.nyu.edu/physcomp/lessons/microcontrollers/analog-input/)
   * [Analog Read Serial](https://www.arduino.cc/en/Tutorial/AnalogReadSerial)
 
+* [CODE from in class](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/code-from-week3-in-class)
 
 * TO DO:
   * create a project on the Arduino that responds to user input
 
-* [CODE from in class](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/code-from-week3-in-class)
 
 ## Week 2
 
