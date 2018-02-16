@@ -107,3 +107,9 @@ void oneAfterAnotherNoLoop(){
  * this does it using a loop which makes for a lot less typing. 
  * than oneOnAtATimeNoLoop() does exactly the same thing with less typing
  */
+
+
+
+
+
+https://www.youtube.com/watch?v=xfjIENgIWbY&feature=youtu.be&app=desktop
