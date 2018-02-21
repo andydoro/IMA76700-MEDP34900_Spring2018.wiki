@@ -25,7 +25,7 @@ void loop() {
   if (buttonState == HIGH) {
    
   
-    // turn piezo on to 1000 Hz:
+    // turn piezo on to 2500 Hz:
     tone(piezo,2500);
     
   } else {
