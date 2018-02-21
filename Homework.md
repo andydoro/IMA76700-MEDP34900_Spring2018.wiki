@@ -12,6 +12,8 @@
   * create a project on the Arduino that responds to user input - **bring in your projects!**
 
 ### Your Homework 
+* Geetram - [INPUT w.LED/Button](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram-Input-w.Button-LED-Homework-3)
+          - [link to video of lights working](https://www.youtube.com/watch?v=RKAwIUpKfPY)
 
 
 ## Week 2
