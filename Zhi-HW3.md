@@ -25,12 +25,29 @@ void loop() {
     digitalWrite(ledPin, LOW);
     delay(100);
      digitalWrite(ledPin1, LOW);
+
     
   } else {
     // turn LED off:
     digitalWrite(ledPin, HIGH);
     delay(100);
     digitalWrite(ledPin1, HIGH);
+     ////////// gap 
+
+     buttonState = digitalRead(buttonPin);
+  // check if the pushbutton is pressed. If it is, the buttonState is HIGH:
+  if (buttonState == LOW) {
+    // turn LED on:
+    digitalWrite(ledPin, LOW);
+    delay(100);
+     digitalWrite(ledPin1, LOW);
+
+    
+  } else {
+    // turn LED off:
+    digitalWrite(ledPin, HIGH);
+    delay(100);
+    digitalWrite(ledPin1, HIGH);
+  } } }
    
-  }
-}
+   
