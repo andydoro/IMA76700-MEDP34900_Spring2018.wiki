@@ -3,7 +3,7 @@
 const int buttonPin = 2;     // the button being pushed is connected to digitial pin 2
 const int ledPin =  13;      // the LED is placed in digital pin 13
 
-// variables will change:
+// variables:
 int buttonState = 0;         // the button when not pressed will be at LOW and the led will be off
                              // when the button is pressed it will be at HIGH and the led will come on
 
