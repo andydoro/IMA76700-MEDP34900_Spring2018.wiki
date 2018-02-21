@@ -11,6 +11,8 @@
 * TO DO:
   * create a project on the Arduino that responds to user input - **bring in your projects!**
 
+### Your Homework 
+
 
 ## Week 2
 
