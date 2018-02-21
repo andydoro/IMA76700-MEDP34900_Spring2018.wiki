@@ -42,6 +42,7 @@
 * Jean - [MY Homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/My-Blinking-Lights)
 * ZHI -[LED](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/zhi-LED)
 * Jason - [Homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week2-HW)
+* Jake - [Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/The-code-I-used-for-Homework-2) & [Video](https://www.youtube.com/watch?v=MNmiSFtK76I)
 ## Week 1
 
 * BUY
