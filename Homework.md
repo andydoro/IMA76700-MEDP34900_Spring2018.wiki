@@ -19,6 +19,7 @@
 * George - [INPUT Button Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-LED-INPUT-Code)
 * Jason - [Input code homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-3-Code)
 * Zhi - [Input code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Zhi-HW3)
+*James - [Input])(https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/JamesKogan_HW3)
 
 ## Week 2
 
