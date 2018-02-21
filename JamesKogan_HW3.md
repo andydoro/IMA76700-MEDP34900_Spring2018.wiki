@@ -1,4 +1,4 @@
-``c++
+```c++
 
 //A button for activating a piezo vibrating at 2500 Hz
 
@@ -34,4 +34,4 @@ void loop() {
   }
 }
 
-``
+```
