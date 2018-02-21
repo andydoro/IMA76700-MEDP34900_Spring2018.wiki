@@ -12,10 +12,12 @@ void setup() {
   pinMode(buttonPin1, INPUT);
   pinMode(buttonPin2, INPUT);
 }
- void loop() { 
-  if(digitalRead(buttonPin1) == LOW){
+ void loop() {
+//if Brightness is high then it'll lower 
+  if(digitalRead(buttonPin1) == LOW){   
     value--;
   }
+//if Brightness is low then it'll rise
   else if(digitalRead(buttonPin2) == LOW){
     value++;
   }
