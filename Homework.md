@@ -17,6 +17,7 @@
           - [INPUT w.LED/Buttons version 2](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram-Input-w.Button-LEDs-Homework-3-version-2)
           -[link to video of lights working](https://www.youtube.com/watch?v=6gn1TdKQxgk)
 * George - [INPUT Button Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-LED-INPUT-Code)
+* Jason - [Input code homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-3-Code)
 
 ## Week 2
 
