@@ -13,8 +13,9 @@
 
 ### Your Homework 
 * Geetram - [INPUT w.LED/Button](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram-Input-w.Button-LED-Homework-3)
-          - [link to video of lights working](https://www.youtube.com/watch?v=6gn1TdKQxgk)
+          - [link to video of lights working](https://www.youtube.com/watch?v=RKAwIUpKfPY)
           - [INPUT w.LED/Buttons version 2](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram-Input-w.Button-LEDs-Homework-3-version-2)
+          -[link to video of lights working](https://www.youtube.com/watch?v=6gn1TdKQxgk)
 
 
 ## Week 2
