@@ -1,6 +1,5 @@
-
+```c++
  
-//LED Pin Variables
 int ledPins[] = {2,3,4,5,6,7,8,9}; //An array to hold the pin each LED is connected to
                                    //i.e. LED #0 is connected to pin 2, LED #1, 3 and so on
                                    //to address an array use ledPins[0] this would equal 2
