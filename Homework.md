@@ -18,7 +18,7 @@
           -[link to video of lights working](https://www.youtube.com/watch?v=6gn1TdKQxgk)
 * George - [INPUT Button Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-LED-INPUT-Code)
 * Jason - [Input code homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-3-Code)
-*Zhi - [Input code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Zhi-HW3)
+* Zhi - [Input code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Zhi-HW3)
 
 ## Week 2
 
