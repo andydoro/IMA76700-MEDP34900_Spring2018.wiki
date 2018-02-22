@@ -2,6 +2,9 @@
 
 * [CODE from accelerometer / RGB LED demo](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/blob/master/week04/adxl335_rgb_example/adxl335_rgb_example.ino)
 
+* WATCH:
+  * [A Brief Introduction to Debugging](https://vimeo.com/channels/debugging)
+
 * TO DO:
   * create a project using AnalogRead and AnalogWrite
 
