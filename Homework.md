@@ -21,6 +21,7 @@
 * Zhi - [Input code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Zhi-HW3)
 * James - [Input](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/JamesKogan_HW3)
 * Lyle - [Input Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/LED-inputs)
+* Bhurin - [Homework 3](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-3)
 
 ## Week 2
 
