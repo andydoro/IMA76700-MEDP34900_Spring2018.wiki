@@ -1,3 +1,5 @@
+[Homework 3 Video](https://www.youtube.com/watch?v=EiCILJqDA9E)
+
 ``` C++
 const int buzzer = 3;
 int ledPins[]= {5,6,7,8,9,10,11,12,13};
