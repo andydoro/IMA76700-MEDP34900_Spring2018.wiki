@@ -6,7 +6,8 @@
   * [A Brief Introduction to Debugging](https://vimeo.com/channels/debugging)
 
 * TO DO:
-  * create a project using `AnalogRead` and `AnalogWrite` - **include a link to a video of the project. otherwise, you will not get full credit**
+  * create a project using `AnalogRead` and `AnalogWrite` 
+  * **include a link to a video of the project. otherwise, you will not get full credit**
 
 ## Week 3
 
