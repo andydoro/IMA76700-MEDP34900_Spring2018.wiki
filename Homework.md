@@ -23,7 +23,7 @@
 * Lyle - [Input Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/LED-inputs)
 * Bhurin - [Homework 3](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-3)
 * Sarah - placeholder/code will be added tonight.
-* Yuie - [Interactive exercise code]()
+* Yuie - [Interactive exercise code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-3-Homework)
 
 ## Week 2
 
