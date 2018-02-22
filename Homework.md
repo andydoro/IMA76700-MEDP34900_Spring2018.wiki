@@ -20,6 +20,7 @@
 * Jason - [Input code homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-3-Code)
 * Zhi - [Input code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Zhi-HW3)
 * James - [Input](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/JamesKogan_HW3)
+* Lyle - [Input Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/LED-inputs)
 
 ## Week 2
 
