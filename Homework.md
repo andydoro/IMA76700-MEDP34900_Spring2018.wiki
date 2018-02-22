@@ -1,3 +1,10 @@
+## Week 4
+
+* [CODE from accelerometer / RGB LED demo](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/blob/master/week04/adxl335_rgb_example/adxl335_rgb_example.ino)
+
+* TO DO:
+  * create a project using AnalogRead and AnalogWrite
+
 ## Week 3
 
 * READ:
