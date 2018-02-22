@@ -65,11 +65,6 @@ buttonState = digitalRead(buttonPin);
   }
   // save the current state as the last state, for next time through the loop
   lastButtonState = buttonState;
-
-
-  // turns on the LED every four button pushes by checking the modulo of the
-  // button push counter. the modulo function gives you the remainder of the
-  // division of two numbers:
   
   /*if(brightness >= 200){
       
