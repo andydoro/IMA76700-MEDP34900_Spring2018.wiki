@@ -1,3 +1,4 @@
+ [Video](https://youtu.be/rs2aQIsnqzQ)
 ```c++
 
 int buttonPin1 = 2;     // the number of the pushbutton pin
