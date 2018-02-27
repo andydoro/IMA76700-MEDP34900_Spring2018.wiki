@@ -10,6 +10,7 @@
   * **include a link to a video of the project. otherwise, you will not get full credit**
 
 * Bhurin - [Homework 4](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-4)
+* George - [HW 4](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-HW-4)
 
 ## Week 3
 
