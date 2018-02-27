@@ -3,7 +3,6 @@
 ```C++
 const int buzzer = 9;
 int ledPin = 10;
-int delayTime = 50;
 int sensorValue;
 int sensorBuzz;
 int sensorLight;
