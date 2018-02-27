@@ -1,4 +1,4 @@
-(Video)[https://youtu.be/1ZsQ09M6wCA]
+[Homework 4 Video](https://youtu.be/1ZsQ09M6wCA)
 
 ```C++
 const int buzzer = 9;
