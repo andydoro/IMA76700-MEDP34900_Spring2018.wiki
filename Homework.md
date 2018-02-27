@@ -29,7 +29,7 @@
           -[link to video of lights working](https://www.youtube.com/watch?v=6gn1TdKQxgk)
 * George - [INPUT Button Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-LED-INPUT-Code)
 * Jason - [Input code homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-3-Code)
-* Zhi - [Input code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Zhi-HW3)
+* Zhi - [Input code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Zhi-HW3) [video](https://www.youtube.com/watch?v=9f6LxC9L4pg)
 * James - [Input](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/JamesKogan_HW3)
 * Lyle - [Input Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/LED-inputs)
 * Bhurin - [Homework 3](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-3)
