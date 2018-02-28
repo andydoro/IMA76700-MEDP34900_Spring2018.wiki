@@ -31,6 +31,7 @@
 * Lyle - [Homework 4](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Analog-Control-Stick)
 * Jeany - [homework 4](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Homework-4)
 * Zhi - [Homework 4](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Analog-Potentiometer) [video](https://www.youtube.com/watch?v=9W2wVnLzZzw)
+* Geetram - [Homework 4](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram-Homework-4) [video](https://www.youtube.com/watch?v=e0jA60M5va4)
 
 ## Week 3
 
