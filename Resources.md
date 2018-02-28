@@ -1,6 +1,11 @@
 ## Arduino
 * [Arduino.cc](https://www.arduino.cc/)
 * [Adafruit Learning System](https://learn.adafruit.com/) - tutorials, project ideas
+* [Arduino Built-In Examples](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
+* [Arduino Project Hub](https://create.arduino.cc/projecthub)
+* [Hackaday.io](https://hackaday.io/projects)
+* [Hackster.io](https://www.hackster.io/arduino/projects)
+* [Instructables](http://www.instructables.com/howto/arduino/)
 
 ## p5.js
 * [p5.js Web Editor](http://alpha.editor.p5js.org/)
