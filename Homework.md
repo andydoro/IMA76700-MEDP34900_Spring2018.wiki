@@ -1,3 +1,19 @@
+## Week 5
+
+* SPECIAL EVENT: [Art, Activism & Algorithms](http://ima-mfa.hunter.cuny.edu/?upcoming-event=another-test-upcoming-event)
+  * Come to Lang Auditorium at 6.30pm on Wednesday. Enter on 69th St. between Park and Lexington.
+  * Read about the artists and their work. Have questions ready.
+    * [Tega Brain](http://tegabrain.com/)
+    * [Surya Mattu](http://samatt.github.io/)
+    * [Jeff Larson](https://www.propublica.org/people/jeff-larson)
+
+* TO DO:
+  * create a project using arrays and `for` loops
+  * **include a link to a video of the project. otherwise, you will not get full credit**
+
+### Your Homework 
+
+
 ## Week 4
 
 * [CODE from accelerometer / RGB LED demo](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/blob/master/week04/adxl335_rgb_example/adxl335_rgb_example.ino)
