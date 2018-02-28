@@ -18,10 +18,10 @@ void loop() {
   analogWrite(ledPin1,  brightness);
   
 
-  brightness = analogRead(potPin) /4;
+  brightness = analogRead(potPin) /7;
   analogWrite(ledPin2, brightness);
   
-   brightness = analogRead(potPin) /4;
+   brightness = analogRead(potPin) /20;
   analogWrite(ledPin3, brightness); 
   
 }
