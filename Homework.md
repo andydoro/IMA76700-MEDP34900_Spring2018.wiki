@@ -34,6 +34,7 @@
 * Geetram - [Homework 4](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram-Homework-4) [video](https://www.youtube.com/watch?v=e0jA60M5va4)
 * Monica - [Homework 4](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-Homework-4)
 * Nicky - [HW 4 CODE](https://github.com/nynz/arduino-coursework/blob/master/Hw%23%204%20PhotoResistor) [VIDEO](https://youtu.be/53xCb5jr4MI)
+* James - placeholder
 
 ## Week 3
 
