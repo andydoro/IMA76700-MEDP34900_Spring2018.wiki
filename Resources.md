@@ -1,5 +1,4 @@
-## Arduino
-* [Arduino.cc](https://www.arduino.cc/)
+## Arduino Tutorials / Project Ideas
 * [Adafruit Learning System](https://learn.adafruit.com/) - tutorials, project ideas
 * [Arduino Built-In Examples](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
 * [Arduino Project Hub](https://create.arduino.cc/projecthub)
