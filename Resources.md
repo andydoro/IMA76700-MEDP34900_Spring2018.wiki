@@ -1,7 +1,7 @@
 ## Arduino Tutorials / Project Ideas
-* [Adafruit Learning System](https://learn.adafruit.com/) - tutorials, project ideas
 * [Arduino Built-In Examples](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
 * [Arduino Project Hub](https://create.arduino.cc/projecthub)
+* [Adafruit Learning System](https://learn.adafruit.com/)
 * [Hackaday.io](https://hackaday.io/projects)
 * [Hackster.io](https://www.hackster.io/arduino/projects)
 * [Instructables](http://www.instructables.com/howto/arduino/)
