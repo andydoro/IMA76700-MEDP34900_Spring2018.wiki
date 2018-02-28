@@ -61,7 +61,7 @@
 * Yuie - [Interactive exercise code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-3-Homework)
 * Monica - [Homework 3](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-Homework)
 * Jean - [homework 3] (https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Homework-Three)
-* Nicky - [Code] (https://github.com/nynz/arduino-coursework/blob/master/HW%203%20Code%20:%20Joystick)/ [Video] (https://youtu.be/vs0w93YCxqk)
+* Nicky - [HW 3 Code](https://github.com/nynz/arduino-coursework/blob/master/HW%203%20Code%20:%20Joystick) [Video](https://youtu.be/vs0w93YCxqk)
 
 ## Week 2
 
