@@ -12,8 +12,6 @@ void setup() {
 pinMode (ledPin1, OUTPUT);
 pinMode (ledPin2, OUTPUT);
 pinMode (button1, INPUT);
-//video: https://vimeo.com/257081888
-
 pinMode (button2, INPUT);
 }
 
