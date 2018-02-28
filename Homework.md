@@ -39,7 +39,7 @@
 * James - [Input](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/JamesKogan_HW3)
 * Lyle - [Input Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/LED-inputs)
 * Bhurin - [Homework 3](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-3)
-* Sarah - placeholder/code will be added tonight.
+* Sarah - [Homework 3](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/%5BSarah-Reysen%5D-Homework-3)
 * Yuie - [Interactive exercise code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-3-Homework)
 * Monica - [Homework 3](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-Homework)
 * Jean - [homework 3] (https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Homework-Three)
