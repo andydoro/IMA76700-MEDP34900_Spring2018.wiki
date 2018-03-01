@@ -1,35 +1,51 @@
 ```c++
 
-;
+int led = 9;
+int analogPin=A0;
+int piezo = 11;
 
-
-int led = 9;           // the PWM pin the LED is attached to
-int brightness = 0; //how bright the LED is
-int squeezeAmount;
-int fadeAmount = 5;    // how many points to fade the LED by
-
-// the setup routine runs once when you press reset:
 void setup() {
-  // declare pin 9 to be an output:
-  pinMode(led, OUTPUT);
+  
+  pinMode(led,OUTPUT);
+  pinMode(piezo,OUTPUT);
 }
 
-// the loop routine runs over and over again forever:
 void loop() {
-
-int squeezeAmount = analogRead(A0); //determine variable amount by reading potentiometer value
-  // set the brightness of pin 9:
-  analogWrite(led, brightness);
-
-  // change the brightness for next time through the loop:
-  brightness = brightness + (squeezeAmount/200);
-
-  // reverse the direction of the fading at the ends of the fade:
-  if (brightness <= 0 || brightness >= 255) {
-    fadeAmount = -fadeAmount;
-  }
   
-  delay(squeezeAmount/30);
+  int potValue = analogRead(analogPin); //Potentiometer reading value
+  int sensorLight = map(potValue,0,1020,0,255);
+  int frequencyPiezo = map(potValue,0,1020,200,2000);
+  
+  if(potValue == 0){
+  noTone(piezo);
+  }
+  else
+  if(potValue < 204){ 
+  analogWrite(led, sensorLight);
+ // tone(piezo,frequencyPiezo, 1000);
+ tone(piezo,200,1000);
+  }
+ else
+  if(potValue < 408){
+  analogWrite(led, sensorLight);
+  tone(piezo,400,1000);
+  }
+  else
+  if(potValue < 612){
+  analogWrite(led, sensorLight);
+  tone(piezo,800,1000);
+  }
+  else
+  if(potValue < 818){
+  analogWrite(led, sensorLight);
+  tone(piezo,1600,1000);
+  }
+  else 
+  if (potValue < 1020){
+  analogWrite(led, sensorLight);
+  tone(piezo,2000,1000);
+  
+  }
 }
 
 ```
