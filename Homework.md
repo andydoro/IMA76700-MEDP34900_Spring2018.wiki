@@ -4,7 +4,7 @@
 
 * SPECIAL EVENT: [Art, Activism & Algorithms](http://ima-mfa.hunter.cuny.edu/?upcoming-event=another-test-upcoming-event)
   * Come to Lang Auditorium on the 4th floor of Hunter North at 6.30pm on Wednesday, March 7.
-  * Read about the artists and their work. Have questions ready.
+  * Read about the speakers and their work. Have questions ready.
     * [Tega Brain](http://tegabrain.com/)
     * [Surya Mattu](http://samatt.github.io/)
     * [Jeff Larson](https://www.propublica.org/people/jeff-larson)
