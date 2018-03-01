@@ -1,5 +1,7 @@
 ## Week 5
 
+* [CODE: from Class](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Code-from-Week-5)
+
 * SPECIAL EVENT: [Art, Activism & Algorithms](http://ima-mfa.hunter.cuny.edu/?upcoming-event=another-test-upcoming-event)
   * Come to Lang Auditorium on the 4th floor of Hunter North at 6.30pm on Wednesday, March 7.
   * Read about the artists and their work. Have questions ready.
