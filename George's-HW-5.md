@@ -1,4 +1,4 @@
-''C++
+''c++
 
 const int buttonPin1 = 13; // the pin number of the pushbutton input
 const int buttonPin2 = 12;
