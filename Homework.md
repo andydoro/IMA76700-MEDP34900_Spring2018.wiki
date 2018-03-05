@@ -8,6 +8,7 @@
     * [Tega Brain](http://tegabrain.com/)
     * [Surya Mattu](http://samatt.github.io/)
     * [Jeff Larson](https://www.propublica.org/people/jeff-larson)
+    * [More relevant readings](https://samatt.github.io/algorithmic-disobedience/)
 
 * TO DO:
   * create a project using arrays and `for` loops
