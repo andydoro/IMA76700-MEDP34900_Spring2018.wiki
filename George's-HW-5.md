@@ -1,4 +1,4 @@
-``c++
+```c++
 
 const int buttonPin1 = 13; // the pin number of the pushbutton input
 const int buttonPin2 = 12;
@@ -40,4 +40,4 @@ int ledPins[] = {2, 3, 4, 5, 6, 7, 8, 9};  //array of LED's
    delay(400);  
   }
  }  
-``
+```
