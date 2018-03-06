@@ -29,21 +29,16 @@ void setup() {
 }
 
 void loop() {
-
   if (Serial.available()){
     soundBrightness = Serial.read();
- 
     digitalWrite(ledPin[3],HIGH);
-
     for(int i = 0; i<3; i++){
       analogWrite(ledPin[i],soundBrightness);
     }
     for(int i = 4; i<7; i++){
       analogWrite(ledPin[i],soundBrightness);
     }
-    
   }
-
 }
 ```
 
