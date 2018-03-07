@@ -1,3 +1,15 @@
+## Week 6
+
+* BUILD: [CIRC05: 8 More LEDs](https://learn.adafruit.com/experimenters-guide-for-metro/circ05-intro)
+  * Recreate this shift register circuit using your '595 chip from your Arduino kit.
+  * For extra credit, try altering the code to create an interesting pattern.
+
+* Midterm Project Proposal
+  * For your midterm project you will make an interactive system that can keep a user engaged with your system.
+  * There should be a clear input and output (unless lack of clarity is the point, in which case there should be good reason for it) which create an ongoing "conversation," as opposed to a "one-liner" project that does one thing without variation. The strongest interactions typically trigger outputs that are prompt and clearly mapped to the inputs.
+  * Come to class prepared to talk about your ideas and what inputs (sensors) and outputs (actuators) you'll be using.
+
+
 ## Week 5
 
 * [CODE: from Class](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Code-from-Week-5)
