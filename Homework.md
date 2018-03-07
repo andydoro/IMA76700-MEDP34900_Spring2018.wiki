@@ -7,7 +7,7 @@
 * Midterm Project Proposal
   * For your midterm project you will make an interactive system that can keep a user engaged with your system.
   * There should be a clear input and output (unless lack of clarity is the point, in which case there should be good reason for it) which create an ongoing "conversation," as opposed to a "one-liner" project that does one thing without variation. The strongest interactions typically trigger outputs that are prompt and clearly mapped to the inputs.
-  * Come to class prepared to talk about your ideas and what inputs (sensors) and outputs (actuators) you'll be using.
+  * Create a new page on the wiki for your project idea and a link below. Come to class prepared to talk about your ideas and what inputs (sensors) and outputs (actuators) you'll be using.
 
 ### Your Homework
 
