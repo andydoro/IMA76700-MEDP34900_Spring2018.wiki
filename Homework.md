@@ -11,6 +11,15 @@
 
 ### Your Homework
 
+### Midterm Proposal Ideas
+
+* Lyle & Nicky
+* Geetram & Jason
+* James & Zhi
+* Monica & Bhurin
+* Yuie & Zeryab
+* Jean & Jake & George
+
 
 ## Week 5
 
