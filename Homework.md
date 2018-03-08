@@ -35,7 +35,7 @@
 * Geetram - [Homework 5](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetram-Homework-5) [video](https://www.youtube.com/watch?v=CFDauEneqPI)
 * Monica - [Homework 5](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-Romero's-Homework-5)
 * [Lyle](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Lights-react-to-the-beats-of-the-song)
-* zhi - [homework 5](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/HomeWork-Loops)
+* zhi - [homework 5](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/HomeWork-Loops) [video](https://www.youtube.com/watch?v=7sYqpBzhO10)
 ## Week 4
 
 * [CODE from accelerometer / RGB LED demo](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/blob/master/week04/adxl335_rgb_example/adxl335_rgb_example.ino)
