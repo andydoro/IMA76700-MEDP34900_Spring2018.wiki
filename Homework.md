@@ -10,6 +10,7 @@
   * Create a new page on the wiki for your project idea and a link below. Come to class prepared to talk about your ideas and what inputs (sensors) and outputs (actuators) you'll be using.
 
 ### Your Homework
+* [Yuie](https://www.youtube.com/watch?v=mHT-ENQmCYo)
 
 ### Midterm Proposal Ideas
 
