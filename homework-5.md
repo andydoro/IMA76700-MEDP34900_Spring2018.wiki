@@ -1,7 +1,8 @@
 //video location https://vimeo.com/259416867/
 
 
-//this is the code that i used to compile this - I used an array, and a for loop. originally, a wire didn't work and //professor doro helped me with it - so it took me a while to figure that out.
+//this is the code that i used to compile this - I used an array, and a for loop. originally, a wire
+//didn't work and professor doro helped me with it - so it took me a while to figure that out.
 
 int ledPins[] = {2, 3, 11, 5, 6, 7, 8, 9};
 
