@@ -1,4 +1,4 @@
-[Homework Video 5](https://youtu.be/_hv1M_jCGx4)
+[Homework 5 Video](https://youtu.be/_hv1M_jCGx4)
 
 ```C++
 int ledPin[] = {3,5,6,8,9,10,11};
