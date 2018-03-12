@@ -1,4 +1,4 @@
-[Homework 6 Video](https://youtu.be/TSI6U85Nb_4)
+[Homework 6 Video]()
 
 ```C++
 int data = 2; 
