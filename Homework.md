@@ -11,6 +11,7 @@
 
 ### Your Homework
 * [Yuie](https://www.youtube.com/watch?v=mHT-ENQmCYo)
+* [Bhurin](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-6)
 
 ### Midterm Proposal Ideas
 
