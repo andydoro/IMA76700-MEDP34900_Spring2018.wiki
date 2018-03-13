@@ -13,7 +13,7 @@
 * [Yuie](https://www.youtube.com/watch?v=mHT-ENQmCYo)
 * Bhurin - [Homework 6](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-6)
 * George - [HW6](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-HW-6)
-* [Lyle](https://www.youtube.com/watch?v=2sK4OaOJJrk)
+* [Lyle](https://www.youtube.com/watch?v=LqOyitNwG8o)
 
 ### Midterm Proposal Ideas
 
