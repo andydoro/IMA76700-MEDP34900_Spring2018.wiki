@@ -20,7 +20,7 @@
 * Geetram & Jason
 * James & Zhi
 * Monica & Bhurin
-* Yuie & Zeryab
+* [Yuie & Zeryab](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Midterm-Project-Proposal:-Yuie-and-Malik)
 * Jean & Jake & George
 
 
