@@ -1,0 +1,1 @@
+We're planning to build a hand held mirror that would detect distance and angle to the user using a proximity sensor and accelerometer. The mirror would be outlined with LEDs and connected to a computer to trigger audio based on user interaction. 
