@@ -1,4 +1,4 @@
-//* c++
+```c++
 
 //Pin Definitions
 //Pin Definitions
@@ -121,4 +121,5 @@ int masks[] = {B11111110, B11111101, B11111011, B11110111, B11101111, B11011111,
    updateLEDs(ledState);              //send the new LED state to the shift register
  }
 
-*//
+```
+[Documentation](https://www.youtube.com/watch?v=1mRa6PY3v_U)
