@@ -1,4 +1,4 @@
-/** c++
+//* c++
 
 //Pin Definitions
 //Pin Definitions
@@ -120,3 +120,5 @@ int masks[] = {B11111110, B11111101, B11111011, B11110111, B11101111, B11011111,
    if(state == ON){ledState = ledState | bits[led];} //if the bit is on we will add it to ledState
    updateLEDs(ledState);              //send the new LED state to the shift register
  }
+
+*//
