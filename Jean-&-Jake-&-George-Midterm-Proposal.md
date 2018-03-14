@@ -1,0 +1,1 @@
+We want to create a fun and interactive project with sound so for our midterm we want to create a piano. The core project will be a piano with 8 button inputs and a Piezo buzzer as our output. We will try to add an LCD display which possibly displays the piano notes you play as you press a button. We also will try to add a potentiometer to control the volume of the buzzer. 
