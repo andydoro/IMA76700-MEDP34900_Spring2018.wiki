@@ -15,6 +15,7 @@
 * George - [HW6](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-HW-6)
 * [Lyle](https://www.youtube.com/watch?v=LqOyitNwG8o)
 * Monica - [Homework 6](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-Romero's-Homework-6)
+* James - [Homework 6)(https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/JamesKogan_HW6)
 
 ### Midterm Proposal Ideas
 
