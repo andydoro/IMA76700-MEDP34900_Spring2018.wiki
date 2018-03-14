@@ -17,6 +17,7 @@
 * Monica - [Homework 6](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-Romero's-Homework-6)
 * James - [Homework 6)(https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/JamesKogan_HW6)
 + Jean - https://vimeo.com/260132203 ; used code from circ 5 
+* Jason - [Homework 6](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Jason-Zhao-HW)
 
 ### Midterm Proposal Ideas
 
