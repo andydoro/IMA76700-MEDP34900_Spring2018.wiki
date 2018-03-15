@@ -15,7 +15,16 @@
     * Why are you interested in it?
     * Why will other people be interested in it?
 
-* DO: Take photos of sketches, brainstorming, inspirations, early circuit diagrams, code snippets, etc. Document your process. 
+* DO: Take photos of sketches, brainstorming, inspirations, early circuit diagrams, pseudo-code, code snippets, etc. Document your creative process. 
+
+### Your Homework
+
+* Lyle & Nicky
+* Geetram & Jason
+* James & Zhi
+* Monica & Bhurin
+* Yuie & Malik
+* Jean & Jake & George
 
 ## Week 6
 
