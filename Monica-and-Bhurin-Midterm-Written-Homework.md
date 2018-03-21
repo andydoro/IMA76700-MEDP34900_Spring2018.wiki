@@ -238,4 +238,4 @@ void userVariables(){
 }
 ```
 
-Here's a [picture] (https://photos.app.goo.gl/5XSvJMurynyVdjBZ2) and [test video](https://youtu.be/e9UNRio1U8M) for our project. We're still trying to figure out how to smooth out the servo and distance sensor. The distance sensor seems finicky depending on what's in front of it and the servo is pretty jittery. Our next step is to create the audio content to accompany the mirror and build the MaxMSP patch. 
+Here's a [picture](https://photos.app.goo.gl/5XSvJMurynyVdjBZ2) and [test video](https://youtu.be/e9UNRio1U8M) for our project. We're still trying to figure out how to smooth out the servo and distance sensor. The distance sensor seems finicky depending on what's in front of it and the servo is pretty jittery. Our next step is to create the audio content to accompany the mirror and build the MaxMSP patch. 
