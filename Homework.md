@@ -22,8 +22,8 @@ Bring your final project to class next week and be prepared to show and talk abo
 * BUILD: Create a working prototype for your midterm project that you can bring in for your classmates (and instructor) to perform "user testing" on. I recommend starting small and making sure you can get each component working separately, and then combining them later once you have each individual part working. If you run into technical problems, post them in the [Issues](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/issues) section of this Github repository so that you can feedback from your classmates and everyone can learn from your questions. Come prepared with questions to ask your user testers to help get the kind of feedback you're looking for and address any issues you're having.
 
 * WRITE: 
-  * Bill of materials; a list of components used
-  * System diagram showing technical components and signal flow. Designate sensors and actuators (inputs and outputs)
+  * **Bill of materials;** a list of components used
+  * **System diagram** showing technical components and signal flow. Designate sensors and actuators (inputs and outputs)
   * A draft of a project description. Address the following questions:
     * What is it?
     * What does it do?
