@@ -3,7 +3,7 @@
 * TO DO:
   * **Finish your midterm project!**
   * **Document your final project!**<br>
-    This post should be more polished than your typical homework post and follow the [Documentaton Guidelines](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Documentation-Guidelines). This should include photos of prototypes and construction, sketches, brainstorming, inspirations, early circuit diagrams, pseudo-code, final code, and a circuit diagram. Add a link to your final documentation post below.
+    This post should be more polished than your typical homework post and follow the [Documentaton Guidelines](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Documentation-Guidelines). Your code should be in a Github repository or at least a Gist. **Your code must be well-commented**. Add a link to your final documentation post below.
   * **Present your midterm project!**<br>
 Bring your final project to class next week and be prepared to show and talk about it. Plan to spend about 5 minutes talking about your project. We'll spend a few minutes using/experiencing your project and the rest of the time will be feedback/discussion. It's up to you whether you want to start with presenting your project or talking about it.
 
