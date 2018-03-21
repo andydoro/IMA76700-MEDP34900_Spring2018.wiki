@@ -1,3 +1,22 @@
+## Week 8
+
+* TO DO:
+  * **Finish your midterm project!**
+  * **Document your final project!**<br>
+    This post should be more polished than your typical homework post and follow the (Documentaton Guidelines)[https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Documentation-Guidelines]. Add a link to your final documentation post below.
+  * **Present your midterm project!**<br>
+Bring your final project to class next week and be prepared to show and talk about it. Plan to spend about 5 minutes talking about your project. We'll spend a few minutes using/experiencing your project and the rest of the time will be feedback/discussion. It's up to you whether you want to start with presenting your project or talking about it.
+
+### Your Homework
+
+* Lyle & Nicky
+* Geetram & Jason
+* James & Zhi
+* Monica & Bhurin
+* Yuie & Malik
+* Jean & Jake & George
+
+
 ## Week 7
 
 * BUILD: Create a working prototype for your midterm project that you can bring in for your classmates (and instructor) to perform "user testing" on. I recommend starting small and making sure you can get each component working separately, and then combining them later once you have each individual part working. If you run into technical problems, post them in the [Issues](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/issues) section of this Github repository so that you can feedback from your classmates and everyone can learn from your questions. Come prepared with questions to ask your user testers to help get the kind of feedback you're looking for and address any issues you're having.
