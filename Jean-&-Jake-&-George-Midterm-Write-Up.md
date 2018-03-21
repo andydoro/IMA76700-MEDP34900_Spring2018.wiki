@@ -1,13 +1,13 @@
 List of Materials:
 
 Board: Arduino UNO
-Standard LCD Screen 16x2
-8 x Pushbutton 12mm
-1 x Piezo Buzzer
-1 x Potentiometer 
-Jumper wires 
-Breadboard
-Resistors 
+*Standard LCD Screen 16x2
+*8 x Pushbutton 12mm
+*1 x Piezo Buzzer
+*1 x Potentiometer 
+*Jumper wires 
+*Breadboard
+*Resistors 
 
 ***
 We'll be building a fun little Arduino piano. It'll be an 8-button piano that anybody can fun making music with it. It'll also have an LCD screen that will visually display the notes you are playing based on what buttons you press. The LCD screen will also have pre-programmed songs that the piano can play by itself.
