@@ -20,4 +20,8 @@ Resistors(3)
 
 Jumper Wires (14)
 
-![](image1.jpg)
+![image 1](https://github.com/yuiewolf/images/blob/master/0320182206.jpg)
+![image 2](https://github.com/yuiewolf/images/blob/master/0320182206a.jpg)
+![image 3](https://github.com/yuiewolf/images/blob/master/0320182207.jpg)
+![image 4](https://github.com/yuiewolf/images/blob/master/0320182208.jpg)
+![image 5](https://github.com/yuiewolf/images/blob/master/0320182216.jpg)
