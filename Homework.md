@@ -22,7 +22,7 @@
 * Lyle & Nicky
 * Geetram & Jason
 * James & Zhi
-* Monica & Bhurin
+* [Monica & Bhurin](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-and-Bhurin-Midterm-Written-Homework)
 * Yuie & Malik
 * Jean & Jake & George
 
