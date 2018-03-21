@@ -7,10 +7,17 @@ The game of whack a mole is pretty fun but it has no other interactivity other t
 The Materials Used In The Project Are: 
 
 Arduino Board
+
 Breadboard
+
 Buzzer
+
 LEDs (3)
+
 Resistors(3)
+
 30 Millimeter Arcade Buttons(3)
+
 Jumper Wires (14)
+
 ![](image1.jpg)
