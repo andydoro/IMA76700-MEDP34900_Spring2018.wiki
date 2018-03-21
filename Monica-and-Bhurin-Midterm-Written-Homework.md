@@ -6,7 +6,7 @@ The audio will be connected serially and controlled by MaxMSP. Accelerometer dat
 
 We were inspired by DIY “smart” mirrors that display information (weather, time, news, etc.) for the user. While we were brainstorming content for our interactive mirror, we thought we could address the idea of our lawmakers “looking at themselves in the mirror” regarding the recent shootings at Parkland and how some lawmakers could still be in bed with the NRA after such a tragic event. We also discussed a more playful approach to a mirror that would tell the user how beautiful they are, which is something that we often don’t tell ourselves enough. We choosing the playful approach.
 
-We imagined that the mirror would be resting on a table and speaking to unsuspecting bystanders. The mirror would encourage users to pick it up, offering guidance and words of encouragement until the user is within a specified range. In that range, the mirror would tell them how beautiful they are through the speakers and text would appear in the LCD behind the two way mirror. 
+We imagined that the mirror would be resting on a table and speaking to unsuspecting bystanders. The mirror would encourage users to pick it up ("Hey! Pick me up!"), offering guidance and words of encouragement until the user is within a specified range ("Bring me closer... Closer..." or "Whoa, too close!"). In that range, the mirror would tell them how beautiful they are through the speakers and text would appear in the LCD behind the two way mirror ("My goodness you're beautiful! Look at yourself, you're beautiful!").
 
 We’re hoping that users will find joy in looking at themselves in the mirror while this magical mirror tells them they’re beautiful. We all need to feel beautiful more often, are we right? Right?! You're beautiful.
 
@@ -238,4 +238,6 @@ void userVariables(){
 }
 ```
 
-Here's a [picture](https://photos.app.goo.gl/5XSvJMurynyVdjBZ2) and [test video](https://youtu.be/e9UNRio1U8M) for our project. We're still trying to figure out how to smooth out the servo and distance sensor. The distance sensor seems finicky depending on what's in front of it and the servo is pretty jittery. Our next step is to create the audio content to accompany the mirror and build the MaxMSP patch. 
+Here's a [picture](https://photos.app.goo.gl/5XSvJMurynyVdjBZ2) and [test video](https://youtu.be/e9UNRio1U8M) for our project. The video is a proof of concept of using the accelerometer to turn on and off distance sensor. 
+
+We're still trying to figure out how to smooth out the distance sensor and servo. The distance sensor seems finicky depending on what's in front of it and the servo is pretty jittery. Our next step is to create the audio content to accompany the mirror and build the MaxMSP patch. 
