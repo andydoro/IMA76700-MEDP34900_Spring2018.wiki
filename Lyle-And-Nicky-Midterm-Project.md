@@ -14,6 +14,6 @@ The Materials Used
 *  Jumper Wires
 *  Resistors
 
-[Fritzing Prototype](https://imgur.com/a/J9teA)
-[Video](https://www.youtube.com/watch?v=_kFDzD85bTA)
+* [Fritzing Prototype](https://imgur.com/a/J9teA)
+* [Video](https://www.youtube.com/watch?v=_kFDzD85bTA)
 
