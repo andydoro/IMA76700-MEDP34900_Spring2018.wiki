@@ -64,6 +64,7 @@ Bring your final project to class next week and be prepared to show and talk abo
 * James - [Homework 6](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/JamesKogan_HW6)
 * Jean - https://vimeo.com/260132203 ; used code from circ 5 
 * Jason - [Homework 6](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Jason-Zhao-HW)
+* Zhi - [HomeWork6](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/CIRC05:-8-More-LEDs) [Video](https://www.youtube.com/watch?v=uW_RRJBgkiM)
 
 ### Midterm Proposal Ideas
 
