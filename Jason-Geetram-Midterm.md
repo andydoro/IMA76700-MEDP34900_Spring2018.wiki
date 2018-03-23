@@ -2,4 +2,4 @@
 
 ```c++
 
-![](https://ibb.co/gJYZKn)
+![](https://ibb.co/gJYZKn.jpg)
