@@ -2,7 +2,7 @@
 ![](https://github.com/geetram/Midterm-Pics/blob/master/leds.jpg)
 
 _March 2018_<br>
-_Jason_
-_Geetram_
-_Physical Computing_
-_Midterm Project_
+_Jason_<br>
+_Geetram_<br>
+_Physical Computing_<br>
+_Midterm Project_<br>
