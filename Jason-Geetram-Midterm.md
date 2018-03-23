@@ -2,4 +2,4 @@
 
 ```c++
 
-![](leds.jpg)
+![](https://ibb.co/gJYZKn)
