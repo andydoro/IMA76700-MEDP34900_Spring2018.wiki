@@ -1,5 +1,5 @@
-# Musical LED's:
+# Musical LED's
 
 ```c++
 
-![](https://ibb.co/gJYZKn.jpg)
+![](https://imgur.com/a/Lj1iz)
