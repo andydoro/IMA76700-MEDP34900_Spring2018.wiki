@@ -1,4 +1,4 @@
 # Musical LED's
 
 ```c++
-![](Midterm-Pics/leds.jpg)
+![](https://github.com/geetram/Midterm-Pics/blob/master/leds.jpg)
