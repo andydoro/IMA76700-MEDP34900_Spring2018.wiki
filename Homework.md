@@ -69,7 +69,7 @@ Bring your final project to class next week and be prepared to show and talk abo
 ### Midterm Proposal Ideas
 
 * Lyle & Nicky
-* [Geetram & Jason](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Jasonn-&-Geetram-Midterm-Proposal)
+* [Geetram & Jason](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Musical-LED's)
 * James & Zhi
 * [Monica & Bhurin](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-and-Bhurin-Midterm-Project-Proposal)
 * [Yuie & Zeryab](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Midterm-Project-Proposal:-Yuie-and-Malik)
