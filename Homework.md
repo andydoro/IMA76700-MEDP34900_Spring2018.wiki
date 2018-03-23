@@ -38,7 +38,7 @@ Bring your final project to class next week and be prepared to show and talk abo
 ### Your Homework
 
 * [Lyle & Nicky](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Lyle-And-Nicky-Midterm-Project)
-* Geetram & Jason
+* [Geetram & Jason](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Jason-Geetram-Midterm)
 * James & Zhi
 * [Monica & Bhurin](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-and-Bhurin-Midterm-Written-Homework)
 * [Yuie & Malik](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Malik-and-Yuie-Week-7-Midterm)
