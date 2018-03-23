@@ -58,6 +58,8 @@ We want to create an interactive design utilizing an Arduino microcontroller and
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/image%20six.jpg)
 
+### Audience
+This design is meant to target anyone that might enjoy LED's or music. It will most likely peak the interest of those who play instruments or have some familiarity with musical notes. The usage of LED's and the joystick will also make it appealing to kids of a younger age(ages 6+) because they are stimulating and engaging. The design itself can be used in bigger projects and modified to perhaps play a song instead of just a specific sound. We see it potentially being used in video games or arcade games. Perhaps if someone wanted to create their own Christmas lights or enhance their Christmas tree, they could use a design like this to do so. Lastly, it was something that we both found interesting simply because of our interests in both lights and music.
 
 
 
