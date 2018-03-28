@@ -13,7 +13,7 @@ Bring your final project to class next week and be prepared to show and talk abo
 * Geetram & Jason
 * James & Zhi
 * Monica & Bhurin
-* Yuie & Malik
+* [Yuie & Malik](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Midterm)
 * Jean & Jake & George
 
 ## Week 7
