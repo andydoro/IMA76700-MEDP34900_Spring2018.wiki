@@ -35,7 +35,7 @@ Bring your final project to class next week and be prepared to show and talk abo
 
 ### Your Homework
 
-* Lyle & Nicky
+* [Lyle & Nicky ](https://gist.github.com/nynz/9066eb2d6e587bcbab98907592e86ad0)
 * Geetram & Jason
 * James & Zhi
 * Monica & Bhurin
