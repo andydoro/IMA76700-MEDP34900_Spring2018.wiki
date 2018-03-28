@@ -8,18 +8,35 @@ In our case, we made three LEDs, Red, Blue, and Green, as our “moles” and th
 
 The project we have made can be improved a lot because there is still a large variety of input we can possibly add to the game. For example, we currently have a buzzer and in the future, for further improvements, we can incorporate a lives counter or even create a board in which we can put in the breadboard and wire and only display the lights and the buttons as if it were a real arcade game. 
 
+[**The Project Code**](https://gist.github.com/yuiewolf/d804f0b6fbe0676581378d1f2ad15b88)
 
-The Fritzing Diagram
+**The Fritzing Diagram**
+
 ![](https://github.com/yuiewolf/images/blob/master/midtermsketch.png)
+**Arduino Board Setup**
+
 ![](https://github.com/yuiewolf/images/blob/master/1.jpg)
+**Project Setup**
+
 ![](https://github.com/yuiewolf/images/blob/master/2.jpg)
+**Project Sketch**
+
 ![](https://github.com/yuiewolf/images/blob/master/3.jpg)
+**Project Pictures**
+
 ![](https://github.com/yuiewolf/images/blob/master/4.jpg)
 ![](https://github.com/yuiewolf/images/blob/master/5.jpg)
 ![](https://github.com/yuiewolf/images/blob/master/6.jpg)
 ![](https://github.com/yuiewolf/images/blob/master/7.jpg)
 ![](https://github.com/yuiewolf/images/blob/master/8.jpg)
 
-[### The Project Code](https://gist.github.com/yuiewolf/d804f0b6fbe0676581378d1f2ad15b88)
+[ The Project Test Video](https://www.youtube.com/watch?v=4yTUTONcjT4&feature=youtu.be)
 
-[### The Project Test Video](https://www.youtube.com/watch?v=4yTUTONcjT4&feature=youtu.be)
+
+_Inspiration:_
+
+[ Original Inspiration Youtube Video of Arduino Whac-a-Mole ](https://www.youtube.com/watch?v=VPrhFJmVRyM)
+
+[Arduino Site Arduino Project](https://create.arduino.cc/projecthub/WT040/whac-a-mole-button-edition-a2d391)
+
+[Fritzing Site](http://fritzing.org/projects/whack-a-mole)
