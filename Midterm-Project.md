@@ -9,7 +9,7 @@ In our case, we made three LEDs, Red, Blue, and Green, as our “moles” and th
 The project we have made can be improved a lot because there is still a large variety of input we can possibly add to the game. For example, we currently have a buzzer and in the future, for further improvements, we can incorporate a lives counter or even create a board in which we can put in the breadboard and wire and only display the lights and the buttons as if it were a real arcade game. 
 
 
-
+The Fritzing Diagram
 ![](https://github.com/yuiewolf/images/blob/master/midtermsketch.png)
 ![](https://github.com/yuiewolf/images/blob/master/1.jpg)
 ![](https://github.com/yuiewolf/images/blob/master/2.jpg)
