@@ -30,13 +30,15 @@ The project we have made can be improved a lot because there is still a large va
 ![](https://github.com/yuiewolf/images/blob/master/7.jpg)
 ![](https://github.com/yuiewolf/images/blob/master/8.jpg)
 
+
 [ The Project Test Video](https://www.youtube.com/watch?v=4yTUTONcjT4&feature=youtu.be)
 
 
-_Inspiration:_
+
+Inspiration:
 
 [ Original Inspiration Youtube Video of Arduino Whac-a-Mole ](https://www.youtube.com/watch?v=VPrhFJmVRyM)
 
-[Arduino Site Arduino Project](https://create.arduino.cc/projecthub/WT040/whac-a-mole-button-edition-a2d391)
+[Arduino Site Whac-a-Mole Project](https://create.arduino.cc/projecthub/WT040/whac-a-mole-button-edition-a2d391)
 
 [Fritzing Site](http://fritzing.org/projects/whack-a-mole)
