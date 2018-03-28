@@ -6,7 +6,7 @@ The project has the fundamentals and concept of an original wack a mole game. It
 
 In our case, we made three LEDs, Red, Blue, and Green, as our “moles” and the user must hit the button to get a point basically. A random light will turn on and the user will have to hit the arcade button accordingly. If the user misses or loses it the buzzer will also sound. Our target audience can range from anyone who likes interactivity and gaming. So for this case, our target audience is basically kids, teens, and adults who enjoy playing interactive and user engaging games. 
 
-The project we have made can be improved a lot because there is still a large variety of input we can possibly add to the game. For example, we currently have a buzzer and in the future, for further improvements, we can incorporate a lives counter or even create a board in which we can put in the breadboard and wire and only display the lights and the buttons as if it were a real arcade game. 
+The project we have made can be improved a lot because there is still a large variety of input we can possibly add to the game. For example, we currently have a buzzer and in the future, for further improvements, we can incorporate a lives counter or even create a board in which we can put in the breadboard and wire and only display the lights and the buttons as if it were a real arcade game possibly with visual effects. 
 
 [**The Project Code**](https://gist.github.com/yuiewolf/d804f0b6fbe0676581378d1f2ad15b88)
 
