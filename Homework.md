@@ -1,4 +1,4 @@
-## Week 11
+## Week 10
 
 * TO DO: FINAL PROJECT PROPOSAL
   * The final project will demonstrate a large amount of time spent outside of class, though we will also spend a significant portion of the last weeks of class dedicated to the completion of this project. As such, it is expected to be more technically and critically engaging.
