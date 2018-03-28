@@ -1,3 +1,28 @@
+## Week 11
+
+* TO DO: FINAL PROJECT PROPOSAL
+  * The final project will demonstrate a large amount of time spent outside of class, though we will also spend a significant portion of the last weeks of class dedicated to the completion of this project. As such, it is expected to be more technically and critically engaging.
+    * Must be functional - your project must work!
+    * Should be soldered- not using a breadboard
+    * Should be novel
+    * Must be well documented, including circuit diagrams and well-commented code
+    * Explain your design processes
+  * Come up with an idea for your final project. After we return from Spring Break you'll have 4 weeks to work to complete this. These will be done individually. Be prepared to give a five minute presentation.  
+  * Address the following questions:
+    * What is it?
+    * What does it do?
+    * How do you use it?
+    * How does it work?
+    * Who is your target audience?
+    * Where is this meant to be seen?
+    * Why are you interested in it?
+    * Why will other people be interested in it?
+
+* READ:
+  * [Physical Computing Greatest Hits (and Misses) by Tom Igoe](https://www.tigoe.com/blog/category/physicalcomputing/176/)
+  * Look at the links in [Resources](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Resources) for project ideas, circuit diagrams and code.
+
+
 ## Week 8
 
 * TO DO:
