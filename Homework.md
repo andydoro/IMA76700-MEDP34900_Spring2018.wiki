@@ -5,9 +5,9 @@
     * Must be functional - your project must work!
     * Should be soldered- not using a breadboard
     * Should be novel
-    * Must be well documented, including circuit diagrams and well-commented code
+    * Must be [well documented](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Documentation-Guidelines), including circuit diagrams and well-commented code
     * Explain your design processes
-  * Come up with an idea for your final project. After we return from Spring Break you'll have 4 weeks to work to complete this. These will be done individually. Be prepared to give a five minute presentation.  
+  * Come up with an idea for your final project. After we return from Spring Break you'll have 4 weeks to work to complete this. These will be done individually. **Be prepared to give a five minute presentation.**  
   * Address the following questions:
     * What is it?
     * What does it do?
