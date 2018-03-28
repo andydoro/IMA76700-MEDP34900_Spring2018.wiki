@@ -8,18 +8,16 @@ _Midterm Project_<br>
 
 
 ### Overview
-We want to create an interactive design utilizing an Arduino microcontroller and concepts we have been exposed to in the past few weeks. The design/unit should engage an audience or individual and draw their attention for a certain amount of time. It should be able to spark curiosity and interest as well as perform under common circumstances without much effort or complications. The design should also have the ability to record and replay the audience/individuals experience for them to see.
-
+We want to create an interactive design utilizing an Arduino microcontroller and concepts we have been exposed to in the past few weeks. The design/unit should engage an audience or individual and draw their attention for a certain amount of time. It should be able to spark curiosity and interest as well as perform under common circumstances without much effort or complications. The design will follow  star wars theme and use sound and LED's
 ### Goals
-1. The joystick will give off a specific input to the LED’s based on its position.
-2. Pair the movement of the individual LED turned on in the path by the joystick potentiometer with a specific musical note for that specific LED/spot.
-3. Have the microcontroller record and playback for the user once they are done.
+1. Have the ability to regulate volume and intensity of buzzer/LED's with potentiometer.
+2. Pair the movement of the individual LED's simultaneously with the sound the buzzer is making
+3. Utilize code and the micro-controller to replicate a star wars theme.
 4. Improve project’s capabilities with user feedback.
 
 ### Materials
-* 7 LED(s)
-* Joystick
-* 2 Button(s)
+* LED(s)
+* Potentiometer
 * Speaker(s)
 * Resistor(s)
 * Breadboard
