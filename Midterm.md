@@ -3,6 +3,7 @@
 
 [Code](https://gist.github.com/yuiewolf/d804f0b6fbe0676581378d1f2ad15b88)
 
+![](https://github.com/yuiewolf/images/blob/master/midtermsketch.png)
 ![](https://github.com/yuiewolf/images/blob/master/1.jpg)
 ![](https://github.com/yuiewolf/images/blob/master/2.jpg)
 ![](https://github.com/yuiewolf/images/blob/master/3.jpg)
