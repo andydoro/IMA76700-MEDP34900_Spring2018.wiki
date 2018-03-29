@@ -58,7 +58,7 @@ We want to create an interactive design utilizing an Arduino microcontroller and
 ![](https://github.com/geetram/Midterm-Pics/blob/master/image%20six.jpg)
 
 
-# StarWars Side Project
+_**StarWars Side Project**_
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/midterm%20code%20fritz_bb.jpg)
 <br>
