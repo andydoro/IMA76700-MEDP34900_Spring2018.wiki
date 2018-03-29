@@ -24,7 +24,7 @@
 
 ### Your Homework
 
-## Week 8
+## Week 8: Midterm
 
 * TO DO:
   * **Finish your midterm project!**
