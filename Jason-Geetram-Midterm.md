@@ -58,7 +58,7 @@ WILL BE UPDATED SOON(03/28/2018)
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/image%20six.jpg)
 <br>
--After some new changes
+**-After some new changes**
 ![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin1.jpg)
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin2.jpg)
