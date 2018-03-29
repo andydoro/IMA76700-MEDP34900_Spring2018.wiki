@@ -21,6 +21,15 @@
 ### Mechanical
 * [McMaster-Carr](https://www.mcmaster.com/)
 
+## Misc
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [Programming Design Systems](https://programmingdesignsystems.com/)
+
+## Hackerspaces
+* [NYC Resistor](https://www.nycresistor.com/)
+* [Fat Cat Fab Lab](https://www.fatcatfablab.org/)
+
+
 ## Soldering Equipment
 ### Tools
 * [soldering iron](https://www.adafruit.com/category/84)
@@ -40,12 +49,4 @@
 * [fume extractor](https://www.adafruit.com/product/3544) [diy](https://learn.adafruit.com/usb-rechargeable-mini-solder-fume-extractor)
 * eye protection
 
-
-## Misc
-* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-* [Programming Design Systems](https://programmingdesignsystems.com/)
-
-## Hackerspaces
-* [NYC Resistor](https://www.nycresistor.com/)
-* [Fat Cat Fab Lab](https://www.fatcatfablab.org/)
 
