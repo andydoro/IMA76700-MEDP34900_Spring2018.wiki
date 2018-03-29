@@ -59,6 +59,7 @@ We want to create an interactive design utilizing an Arduino microcontroller and
 
 
 _**StarWars Side Project**_
+<br>
 [Video](https://www.youtube.com/watch?v=n320i_a0kU0)
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/midterm%20code%20fritz_bb.jpg)
