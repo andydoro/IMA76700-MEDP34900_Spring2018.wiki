@@ -62,6 +62,12 @@ _**StarWars Side Project**_
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/midterm%20code%20fritz_bb.jpg)
 <br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/20180328_164820.jpg)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/20180328_210810.jpg)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/20180328_210813.jpg)
+<br>
 This side project utilized LED's and a Piezo Speaker. The code would input specific Hertz's with a combination of PWM and the speaker and LED's would give an output. The output would sound similiar to that of the Star Wars theme and the LED's would dim as a response to the PWM occurring and would synchronize with the rthyme of the theme.
 
 _**-Code**_
