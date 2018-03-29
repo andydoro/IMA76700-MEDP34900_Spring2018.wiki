@@ -21,6 +21,26 @@
 ### Mechanical
 * [McMaster-Carr](https://www.mcmaster.com/)
 
+## Soldering Equipment
+### Tools
+* [soldering iron](https://www.adafruit.com/category/84)
+* [wire strippers](https://www.adafruit.com/product/527)
+* [diagonal cutters](https://www.adafruit.com/product/152)
+* [small pliers](https://www.adafruit.com/product/146)
+* [vise](https://www.adafruit.com/product/151)
+* [helping hands](https://www.adafruit.com/product/291)
+* solder sucker - [standard](https://www.adafruit.com/product/148) [pro](https://www.adafruit.com/product/1597)
+* copper braid / [solder wick](https://www.adafruit.com/product/149)
+### Expendables
+* [solder](https://www.adafruit.com/product/1886) - get lead free!
+* [perfboard](https://www.adafruit.com/product/2670)
+* [perma-proto](https://www.adafruit.com/category/466)
+* wire - [solid core](https://www.adafruit.com/product/3174) is better for breadboards
+### Safety
+* [fume extractor](https://www.adafruit.com/product/3544) [diy](https://learn.adafruit.com/usb-rechargeable-mini-solder-fume-extractor)
+* eye protection
+
+
 ## Misc
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Programming Design Systems](https://programmingdesignsystems.com/)
