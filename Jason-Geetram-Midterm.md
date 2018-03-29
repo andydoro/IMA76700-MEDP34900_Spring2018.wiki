@@ -58,14 +58,14 @@ We want to create an interactive design utilizing an Arduino microcontroller and
 ![](https://github.com/geetram/Midterm-Pics/blob/master/image%20six.jpg)
 
 
-_**StarWars Side Project**_
+## _**StarWars Side Project**_
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/midterm%20code%20fritz_bb.jpg)
 <br>
 This side project utilized LED's and a Piezo Speaker. The code would input specific Hertz's with a combination of PWM and the speaker and LED's would give an output. The output would sound similiar to that of the Star Wars theme and the LED's would dim as a response to the PWM occurring and would synchronize with the rthyme of the theme.
 
 -Code
-_(Borrowed not written, but combined with unique wiring)_
+**_(Borrowed not written, but combined with unique wiring)_**
 ```C++
 #define  c3    7634
 #define  d3    6803
