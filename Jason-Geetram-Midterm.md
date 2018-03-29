@@ -57,6 +57,14 @@ WILL BE UPDATED SOON(03/28/2018)
 ![](https://github.com/geetram/Midterm-Pics/blob/master/image%20five.jpg)
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/image%20six.jpg)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin1.jpg)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin2.jpg)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin3.jpg)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin4.jpg)
 
 
 _**StarWars Side Project**_
