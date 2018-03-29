@@ -64,7 +64,7 @@ We want to create an interactive design utilizing an Arduino microcontroller and
 <br>
 This side project utilized LED's and a Piezo Speaker. The code would input specific Hertz's with a combination of PWM and the speaker and LED's would give an output. The output would sound similiar to that of the Star Wars theme and the LED's would dim as a response to the PWM occurring and would synchronize with the rthyme of the theme.
 
--Code
+_**-Code**_
 **_(Borrowed not written, but combined with unique wiring)_**
 ```C++
 #define  c3    7634
