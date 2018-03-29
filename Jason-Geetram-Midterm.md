@@ -45,7 +45,7 @@ We want to create an interactive design utilizing an Arduino microcontroller and
 9. Record final product
 
 ### Project Work
-WILL BE UPDATED SOON
+WILL BE UPDATED SOON(03/28/2018)
 ![](https://github.com/geetram/Midterm-Pics/blob/master/image%20one.jpg)
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/image%20two.jpg)
