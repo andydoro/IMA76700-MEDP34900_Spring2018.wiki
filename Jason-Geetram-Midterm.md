@@ -12,7 +12,7 @@ We want to create an interactive design utilizing an Arduino microcontroller and
 
 ### Goals
 1. Have the ability to regulate volume and intensity of buzzer/LED's with potentiometer.
-2. Pair the movement of the individual LED's simultaneously with the sound the buzzer is making
+2. Pair the individual LED's with the musical note the Piezo is making
 3. Utilize code and the micro-controller to replicate a musical theme/scale.
 4. Improve project’s capabilities with user feedback.
 
