@@ -1,5 +1,7 @@
 The final version of our midterm became an interactive mirror that would engage the user and deliver a message of "YOU'RE BEAUTIFUL" once the user was in a specified range to the mirror.
 
+Below is our final code for the midterm.
+
 ***
 
 ```C++
