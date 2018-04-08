@@ -66,6 +66,8 @@ We want to create an interactive design utilizing an Arduino microcontroller and
 ![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin3.jpg)
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin4.jpg)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/midterm%20fritz.JPG)
 
 _**-Code**_
 <br>
