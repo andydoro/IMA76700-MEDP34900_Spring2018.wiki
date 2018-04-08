@@ -68,6 +68,7 @@ We want to create an interactive design utilizing an Arduino microcontroller and
 ![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin4.jpg)
 
 _**-Code**_
+[Video](https://youtu.be/4OwSMJ3dt_M)
 ```C++
 //setup
 int xPin = A1;
