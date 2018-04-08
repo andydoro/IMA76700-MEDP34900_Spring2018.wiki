@@ -67,6 +67,80 @@ We want to create an interactive design utilizing an Arduino microcontroller and
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin4.jpg)
 
+_**-Code**_
+```C++
+//setup
+int xPin = A1;
+int yPin = A0;
+int buttonPin = 2;
+int led[] = {13,12,11,10,9,8,7,6};
+int xPosition = 0;
+int yPosition = 0;
+int current = 0;
+int old = -1;
+int scale[] = {261.63, 293.66,329.63,349.23,392,440,493.88,523.25};
+
+
+void setup()
+{
+Serial.begin(9600);
+pinMode(xPin, INPUT);
+pinMode(5, OUTPUT);
+pinMode(yPin, INPUT);
+for(int i = 0; i < 8; i++){        
+   pinMode(led[i],OUTPUT); 
+ } 
+}
+
+void loop()
+
+{
+//read joystick
+  xPosition = analogRead(xPin);
+  yPosition = analogRead(yPin);
+//play setup
+    digitalWrite(led[current],HIGH);
+    digitalWrite(led[old],LOW);
+    tone(5,scale[current]);
+
+    
+//read moves
+  if (xPosition>=1000 and current<8 and old<6){
+    current ++;
+    old = current-1;
+    delay(200);
+    
+  }
+  if (xPosition<=0 and current>-10 ){
+    current--;
+    old = current+1;
+    delay(200);
+  }
+    if (yPosition>=1000 and current >1){
+    current-=2;
+    old = current+2;
+    delay(200);
+    
+  }
+  if (yPosition<=0 and current <6 ){
+    current +=2;
+    old = current-2;
+    delay(200);
+    
+  }
+  
+  
+}
+ 
+
+
+//
+//507 =  neutral
+//up/right = 1000 
+//down/left = 0
+```
+
+
 
 _**StarWars Side Project**_
 <br>
