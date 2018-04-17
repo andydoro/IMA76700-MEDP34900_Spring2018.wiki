@@ -26,7 +26,7 @@
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Programming Design Systems](https://programmingdesignsystems.com/)
 
-## Hackerspaces
+## Local Hackerspaces
 * [NYC Resistor](https://www.nycresistor.com/)
 * [Fat Cat Fab Lab](https://www.fatcatfablab.org/)
 
