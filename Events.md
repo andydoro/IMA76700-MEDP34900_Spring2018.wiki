@@ -46,3 +46,7 @@ There are [live performances](https://pioneerworks.org/programs/four-simultaneou
 [Art, Activism and Algorithms](http://ima-mfa.hunter.cuny.edu/?upcoming-event=another-test-upcoming-event)  
 Hunter Lang Auditorium 
 
+## May
+
+### May 15-16, 4-8pm
+[ITP Spring Show 2018](https://itp.nyu.edu/shows/spring2018/)
