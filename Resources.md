@@ -18,6 +18,8 @@
 * [Tinkersphere](http://tinkersphere.com/) - local supplier
 * [Leeds Radio](http://www.leedsradio.com/) - electronics store in the Bronx
 * [Digikey](https://www.digikey.com/) - wholesale electronics
+* [Mouser](https://www.mouser.com/) - wholesale electronics
+* [Jameco](https://www.jameco.com/) - wholesale electronics
 ### Mechanical
 * [McMaster-Carr](https://www.mcmaster.com/)
 
