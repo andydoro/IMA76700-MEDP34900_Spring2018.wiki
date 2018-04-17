@@ -22,6 +22,7 @@
 * [McMaster-Carr](https://www.mcmaster.com/)
 
 ## Misc
+* [Octopart](https://octopart.com/)
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Programming Design Systems](https://programmingdesignsystems.com/)
 
