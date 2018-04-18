@@ -23,6 +23,7 @@
   * Look at the links in [Resources](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Resources) for project ideas, circuit diagrams and code.
 
 ### Your Homework
+* [Bhurin](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Final-Project-Proposal)
 
 ## Week 8: Midterm Project
 
