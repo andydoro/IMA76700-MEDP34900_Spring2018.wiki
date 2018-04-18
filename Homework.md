@@ -15,7 +15,7 @@ Think of this as a simulation of your final project that exists in the playteste
   * Have the user use your prototype using the same gestures and movements as if they were using a functional version.
   * Show, don't tell. You can fill in the blanks by narrating the experience but if it's meant to be a visual experience, show. If it's auditory, play sounds. If there is physical feedback, recreate this somehow.
 
-* Do any assignments you've missed. Do tutorials that you find interesting. Look at code examples from previous classes and try to make something new with them. etc etc. Just make sure you don't stop coding and building circuits and that you spend time practicing the topics that you're still struggling with.
+* Do any assignments you've missed. Do tutorials that you find interesting.
 
 * **Required:** Ask a question in the Github [issues](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/issues) section. This can be something you couldn't figure out how to do in your homework assignments and gave up on. Something you're still struggling to understand from class. Something you'd like to know how to do in Arduino but have no idea how it would actually be done. etc.
 
