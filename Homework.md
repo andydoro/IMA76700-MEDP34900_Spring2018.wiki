@@ -44,6 +44,7 @@ Think of this as a simulation of your final project that exists in the playteste
 * [Geetram](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetrams-Final-Project)
 * [zhi](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Zhi-final-Project)
 * [Monica](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica's-Final-Project-Proposal)
+* [Yuie](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Wolf-Final-Proposal)
 ## Week 8: Midterm Project
 
 * TO DO:
