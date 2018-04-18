@@ -1,3 +1,26 @@
+## Week 11
+
+* Finalize your Final Project Proposal based on feedback from the class. Include a list of supplies needed, a 
+system diagram showing the different technical components of the project and how they talk to each other (a rough sketch is fine), a timeline with goals for each week leading up to final presentations on May 16th. Here are some questions to get you going.
+  * What is it?
+  * What does it do?
+  * How do you use it?
+  * Who is your target audience?
+  * Where is this meant to be seen?
+  * Why are you interested in it? Why should other people be interested in it?
+
+* **Playtesting:** Bring a mock version of your final project to playtest with your peers. Provide a simple set of instructions on how to use the project if necessary. Come prepared with a series of questions to ask your playtesters after they've used your project.  
+Think of this as a simulation of your final project that exists in the playtester's mind, and you're creating the physical props and environment that will facilitate this simulation. This doesn't have to be a functional prototype, although the closer you can get to the real thing the better. You can fake it using paper or cardboard props or off-the-shelf objects, moving things around by hand and leaving it up to the user's imagination to fill in the blanks, for example. Just make it as close to the actual experience as possible so your playtesters can give you useful feedback. A few examples of how to do this are:
+  * Make things to scale
+  * Have the user use your prototype using the same gestures and movements as if they were using a functional version.
+  * Show, don't tell. You can fill in the blanks by narrating the experience but if it's meant to be a visual experience, show. If it's auditory, play sounds. If there is physical feedback, recreate this somehow.
+
+* Do any assignments you've missed. Do tutorials that you find interesting. Look at code examples from previous classes and try to make something new with them. etc etc. Just make sure you don't stop coding and building circuits and that you spend time practicing the topics that you're still struggling with.
+
+* **Required:** Ask a question in the Github [issues](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/issues) section. This can be something you couldn't figure out how to do in your homework assignments and gave up on. Something you're still struggling to understand from class. Something you'd like to know how to do in Arduino but have no idea how it would actually be done. etc.
+
+### Your Homework
+
 ## Week 9
 
 * TO DO: FINAL PROJECT PROPOSAL
