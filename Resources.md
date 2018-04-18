@@ -42,7 +42,7 @@
 * [small pliers](https://www.adafruit.com/product/146)
 * [vise](https://www.adafruit.com/product/151)
 * [helping hands](https://www.adafruit.com/product/291)
-* solder sucker - [standard](https://www.adafruit.com/product/148) [pro](https://www.adafruit.com/product/1597)
+* solder sucker - [standard](https://www.adafruit.com/product/148) / [pro](https://www.adafruit.com/product/1597)
 * copper braid / [solder wick](https://www.adafruit.com/product/149)
 ### Expendables
 * [solder](https://www.adafruit.com/product/1886) - get lead free!
