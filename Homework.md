@@ -24,7 +24,7 @@
 
 ### Your Homework
 * [Bhurin](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Final-Project-Proposal)
-
+* [Geetram](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetrams-Final-Project)
 ## Week 8: Midterm Project
 
 * TO DO:
