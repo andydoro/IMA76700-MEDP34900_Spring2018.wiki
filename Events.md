@@ -49,7 +49,7 @@ Hunter Lang Auditorium
 ## May
 
 ### May 2, 1.30-3pm
-[iARTmix: art + sound + tech](http://fm.hunter.cuny.edu/iartmix-art-sound-tech-3/)
+[iARTmix: art + sound + tech](http://fm.hunter.cuny.edu/iartmix-art-sound-tech-3/)  
 TV Studio (HN436) & Blackbox (HN543)
 
 ### May 15-16, 4-8pm
