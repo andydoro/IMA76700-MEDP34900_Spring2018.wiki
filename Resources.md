@@ -31,6 +31,7 @@
 ## Local Hackerspaces
 * [NYC Resistor](https://www.nycresistor.com/)
 * [Fat Cat Fab Lab](https://www.fatcatfablab.org/)
+* [JC Fab Lab](http://jcfablab.com/)
 
 
 ## Soldering Equipment
