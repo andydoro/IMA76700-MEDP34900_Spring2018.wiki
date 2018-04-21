@@ -61,7 +61,7 @@ Bring your final project to class next week and be prepared to show and talk abo
 * James & Zhi
 * [Monica & Bhurin](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-and-Bhurin-Midterm)
 * [Yuie & Malik](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Midterm)
-* Jean & Jake & George
+* [Jean & Jake & George](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Jean-&-Jake-&-George-Final-Midterm)
 
 ## Week 7
 
