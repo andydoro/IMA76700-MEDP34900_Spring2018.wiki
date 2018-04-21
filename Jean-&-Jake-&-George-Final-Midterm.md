@@ -1,6 +1,5 @@
 [Video of Final Mid-Term Build](https://youtu.be/MHWitsJW_Vc)
 ***
-![](https://docs.google.com/viewerng/viewer?url=https://halckemy.s3.amazonaws.com/uploads/pdf_file/file/120809/Electronic+Keyboard_bb.pdf)
 ***
 Here is the final code used for the piano.
 
