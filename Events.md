@@ -46,6 +46,13 @@ There are [live performances](https://pioneerworks.org/programs/four-simultaneou
 [Art, Activism and Algorithms](http://ima-mfa.hunter.cuny.edu/?upcoming-event=another-test-upcoming-event)  
 Hunter Lang Auditorium 
 
+## April
+
+### April 26, 4.30-6pm
+Tasha Levin, author of "Surveillance Valley: The Secret Military History of the Internet"   
+HN544, IMA Grad Lab 
+
+
 ## May
 
 ### May 2, 1.30-3pm
