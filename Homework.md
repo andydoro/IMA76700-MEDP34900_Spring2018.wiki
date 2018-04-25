@@ -9,6 +9,7 @@
 * Where is this meant to be seen?
 * Why are you interested in it?
 * Why will other people be interested in it?
+
 Your project plan should include the following:
 * List of supplies
 * System diagram showing technical components and signal flow
