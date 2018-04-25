@@ -49,7 +49,7 @@ Hunter Lang Auditorium
 ## April
 
 ### April 26, 4.30-6pm
-Tasha Levin, author of "Surveillance Valley: The Secret Military History of the Internet"   
+Yasha Levine, author of "Surveillance Valley: The Secret Military History of the Internet"   
 HN544, IMA Grad Lab 
 
 
