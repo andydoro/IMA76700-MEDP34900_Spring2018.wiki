@@ -1,3 +1,42 @@
+## Week 12
+
+**Final Project Update:** Based on the feedback you received in class, update your project description and project plan. Your description should answer the following questions:
+* What is it?
+* What does it do?
+* How do you use it?
+* How does it work?
+* Who is your target audience?
+* Where is this meant to be seen?
+* Why are you interested in it?
+* Why will other people be interested in it?
+Your project plan should include the following:
+* List of supplies
+* System diagram showing technical components and signal flow
+* Weekly timeline with specific measurable goals
+
+Document whatever progress you make with your project and include that in your post. For example, if you bought parts, include photos/documentation/tutorials. If you build any prototypes, include code, photos, video, etc. I recommend starting small and building each component separately, and then combining them later once you have each individual part working.
+Come to class prepared to provide an update on your project. What are you done with? What are you having trouble with? Come with questions for the class so we can help with whatever your trouble areas are.
+
+### Teacher Evaluation 
+
+The evaluation period will be held from Wednesday, April 25th through Thursday, May 17th  
+
+These evaluations will be conducted online and are **anonymous**. Log in one of two ways using your Hunter netID and password:
+* Smartphone: [www.hunter.cuny.edu/mobilete](www.hunter.cuny.edu/mobilete)
+* Computer: [www.hunter.cuny.edu/te](www.hunter.cuny.edu/te)
+
+
+**Extra credit:** Send me an email with feedback about the course so far. Here are a few questions off the top of my head to get you started.
+
+* How are you feeling?
+* What do you like/dislike about the course?
+* Which aspects of the course have been working/not working for you?
+* Which specific topics/demos/assignments/etc. did you enjoy the most/least?
+* What topics do you feel most/least comfortable with?
+* What would you add or remove from the course?
+* What kinds of supplies or resources would help you if they were available?
+
+
 ## Week 11
 
 * Finalize your Final Project Proposal based on feedback from the class. Include a list of supplies needed, a 
