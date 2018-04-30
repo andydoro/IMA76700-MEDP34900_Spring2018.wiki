@@ -16,6 +16,7 @@
 * [Adafruit](https://www.adafruit.com/)
 * [Sparkfun](https://www.sparkfun.com/)
 * [Tinkersphere](http://tinkersphere.com/) - local supplier
+* [Micro Center](http://www.microcenter.com/site/stores/brooklyn.aspx) - large store in Sunset Park with some physical computing supplies
 * [Leeds Radio](http://www.leedsradio.com/) - electronics store in the Bronx
 * [Digikey](https://www.digikey.com/) - wholesale electronics
 * [Mouser](https://www.mouser.com/) - wholesale electronics
