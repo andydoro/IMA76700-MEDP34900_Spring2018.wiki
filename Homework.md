@@ -40,8 +40,8 @@ These evaluations will be conducted online and are **anonymous**. Log in one of
 
 ### Your Homework
 
-[Jean's HW](https://drive.google.com/file/d/1XNNUjlN36IfRCUNC08dugH6LAajWasMI/view?usp=sharing)
-[Yuie Wolf](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Proposal)
+* [Jean's HW](https://drive.google.com/file/d/1XNNUjlN36IfRCUNC08dugH6LAajWasMI/view?usp=sharing)
+* [Yuie Wolf](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Proposal)
 
 ## Week 11
 
