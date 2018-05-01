@@ -2,6 +2,12 @@ My final will be an arduino based plant moisture reader. The moisture reader can
 
 The people who would enjoy this project would be those who like having plants in their apartment or house but tend to forget to water their plants. The reader will remind people that they have to water their plant, thus saving the plant's life and adding freshness to a room.
 
+The time table will be:
+April 26- prototype moisture reader
+May 3- prototype lcd screen
+May 10 - finalize placement of everything; solder onto board
+May 17- build enclosure for project 
+
 The required materials will be:
 * arduino 
 * Sparkfun soil moisture reader
