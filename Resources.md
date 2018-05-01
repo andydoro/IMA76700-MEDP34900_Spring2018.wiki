@@ -30,10 +30,12 @@
 * [Programming Design Systems](https://programmingdesignsystems.com/)
 
 ## Local Hackerspaces
-* [NYC Resistor](https://www.nycresistor.com/)
-* [Fat Cat Fab Lab](https://www.fatcatfablab.org/)
-* [JC Fab Lab](http://jcfablab.com/)
+* [NYC Resistor](https://www.nycresistor.com/) - Gowanus
+* [Fat Cat Fab Lab](https://www.fatcatfablab.org/) - Greenwich Village
+* [JC Fab Lab](http://jcfablab.com/) - Jersey City
 
+## Test Equipment
+* [multimeter](https://www.adafruit.com/?q=multimeter)
 
 ## Soldering Equipment
 ### Tools
