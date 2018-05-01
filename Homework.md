@@ -16,7 +16,8 @@ Your project plan should include the following:
 * Weekly timeline with specific measurable goals
 
 Document whatever progress you make with your project and include that in your post. For example, if you bought parts, include photos/documentation/tutorials. If you build any prototypes, include code, photos, video, etc. I recommend starting small and building each component separately, and then combining them later once you have each individual part working.
-Come to class prepared to provide an update on your project. What are you done with? What are you having trouble with? Come with questions for the class so we can help with whatever your trouble areas are.
+
+Come to class prepared to provide an update on your project. **Bring in what you have so far.** What are you done with? What are you having trouble with? Come with questions for the class so we can help with whatever your trouble areas are.
 
 ### Teacher Evaluation 
 
