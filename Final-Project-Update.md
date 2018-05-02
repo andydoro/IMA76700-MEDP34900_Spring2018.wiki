@@ -33,6 +33,9 @@ TBD
 
 **Weekly timeline with specific measurable goals:**
 Week 1: Rethink project and any additions/subtractions
+
 Week 2: Obtain materials and start working on code
+
 Week 3: Obtain help on code online/in person.
+
 Week 4: Put it all together/workout flaws.
