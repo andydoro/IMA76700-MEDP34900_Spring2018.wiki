@@ -17,3 +17,8 @@ For my final project I'll be making a sound/music reactive LED hat with an LCD d
 **Why will other people be interested in it?:** Other people will be interested in it because the bright LED's will be attractive to watch with a song playing and also the fact that this can be worn as an accessory for any outfit. 
 
 ## List Of Supplies 
+[Adafruit NeoPixel LED Strip 30LED Meter](https://www.adafruit.com/product/2562)
+
+[Adafruit 15x7 CharliePlex LED Matrix FeatherWing - Cool White](https://www.adafruit.com/product/3138)
+
+[Assembled Feather HUZZAH w/ ESP8266 WiFi With Stacking Headers](Assembled Feather HUZZAH w/ ESP8266 WiFi With Stacking Headers)
