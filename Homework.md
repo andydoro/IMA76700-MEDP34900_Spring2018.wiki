@@ -103,6 +103,7 @@ Think of this as a simulation of your final project that exists in the playteste
 * [Yuie](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Wolf-Final-Proposal)
 * [George](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-Final-Project-Proposal)
 * [Jean] (https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Project-proposal)
+* [Nicky](https://github.com/nynz/arduino-coursework/blob/master/animatronictail-proposal)
 ## Week 8: Midterm Project
 
 * TO DO:
