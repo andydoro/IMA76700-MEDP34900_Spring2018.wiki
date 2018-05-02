@@ -1,6 +1,6 @@
 ## Teacher Evaluation 
 
-The evaluation period will be held from Wednesday, April 25th through Thursday, May 17th  
+The evaluation period will be held until **Thursday, May 17th**  
 
 These evaluations will be conducted online and are **anonymous**. Log in one of two ways using your Hunter netID and password:
 * Smartphone: [www.hunter.cuny.edu/mobilete](www.hunter.cuny.edu/mobilete)
