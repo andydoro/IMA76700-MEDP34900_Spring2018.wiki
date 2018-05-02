@@ -21,4 +21,4 @@ For my final project I'll be making a sound/music reactive LED hat with an LCD d
 
 [Adafruit 15x7 CharliePlex LED Matrix FeatherWing - Cool White](https://www.adafruit.com/product/3138)
 
-[Assembled Feather HUZZAH w/ ESP8266 WiFi With Stacking Headers](Assembled Feather HUZZAH w/ ESP8266 WiFi With Stacking Headers)
+[Assembled Feather HUZZAH w/ ESP8266 WiFi With Stacking Headers](https://www.adafruit.com/product/3213)
