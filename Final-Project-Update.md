@@ -35,8 +35,10 @@ the sprite to move up, after you stop touching the screen the sprite will fall d
 
 7)Game case(to cover wires/board/uno board)
 
+
 **System diagram showing technical components and signal flow:**
 TBD
+
 
 **Weekly timeline with specific measurable goals:**
 
