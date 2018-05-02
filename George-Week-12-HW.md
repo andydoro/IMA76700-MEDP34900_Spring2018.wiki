@@ -22,3 +22,15 @@ For my final project I'll be making a sound/music reactive LED hat with an LCD d
 [Adafruit 15x7 CharliePlex LED Matrix FeatherWing - Cool White](https://www.adafruit.com/product/3138)
 
 [Assembled Feather HUZZAH w/ ESP8266 WiFi With Stacking Headers](https://www.adafruit.com/product/3213)
+
+Any Fitted Hat
+
+## Weekly Timeline
+
+**Week 1:** Design Project to fit all pieces on a hat. Research what equipment is needed.
+
+**Week 2:** Purchase equipment and start pseudo-code for the LED Strip and LED screen.
+
+**Week 3:** Cut, Solder, and wire equipment to be ready to test and use. Continue with finalizing the code for the devices.
+
+**Week 4:** Finalize the code so both devices work properly and then attach the components onto the hat so they fit properly.
