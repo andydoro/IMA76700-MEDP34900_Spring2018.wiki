@@ -1,3 +1,30 @@
+## Teacher Evaluation 
+
+The evaluation period will be held from Wednesday, April 25th through Thursday, May 17th  
+
+These evaluations will be conducted online and are **anonymous**. Log in one of two ways using your Hunter netID and password:
+* Smartphone: [www.hunter.cuny.edu/mobilete](www.hunter.cuny.edu/mobilete)
+* Computer: [www.hunter.cuny.edu/te](www.hunter.cuny.edu/te)
+
+**Extra credit:** Send me an email with feedback about the course so far. Here are a few questions off the top of my head to get you started.
+
+* How are you feeling?
+* What do you like/dislike about the course?
+* Which aspects of the course have been working/not working for you?
+* Which specific topics/demos/assignments/etc. did you enjoy the most/least?
+* What topics do you feel most/least comfortable with?
+* What would you add or remove from the course?
+* What kinds of supplies or resources would help you if they were available?
+
+## Week 13
+
+* User Testing: Bring in a working prototype of your final project that you can test with your classmates. We will spend next class user Testing each project in pairs and providing feedback. You should have some aspect of your final project working at this point. Come prepared with questions to ask your user testers to help get the kind of feedback you're looking for and address any issues you're having. 
+
+* Final Project Update: Document any progress in a wiki post- any issues you're having, any changes to your idea, next steps, etc. 
+
+### Your Homework
+
+
 ## Week 12
 
 **Final Project Update:** Based on the feedback you received in class, update your project description and project plan. Your description should answer the following questions:
@@ -19,24 +46,7 @@ Document whatever progress you make with your project and include that in your p
 
 Come to class prepared to provide an update on your project. **Bring in what you have so far.** What are you done with? What are you having trouble with? Come with questions for the class so we can help with whatever your trouble areas are.
 
-### Teacher Evaluation 
 
-The evaluation period will be held from Wednesday, April 25th through Thursday, May 17th  
-
-These evaluations will be conducted online and are **anonymous**. Log in one of two ways using your Hunter netID and password:
-* Smartphone: [www.hunter.cuny.edu/mobilete](www.hunter.cuny.edu/mobilete)
-* Computer: [www.hunter.cuny.edu/te](www.hunter.cuny.edu/te)
-
-
-**Extra credit:** Send me an email with feedback about the course so far. Here are a few questions off the top of my head to get you started.
-
-* How are you feeling?
-* What do you like/dislike about the course?
-* Which aspects of the course have been working/not working for you?
-* Which specific topics/demos/assignments/etc. did you enjoy the most/least?
-* What topics do you feel most/least comfortable with?
-* What would you add or remove from the course?
-* What kinds of supplies or resources would help you if they were available?
 
 ### Your Homework
 
