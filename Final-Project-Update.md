@@ -20,6 +20,7 @@ the sprite to move up, after you stop touching the screen the sprite will fall d
 ## Project Plan
 
 **List of supplies:**
+
 1)Breadboard
 2)Arduino Uno
 3)2.8" TFT Touch Shield for Arduino with Resistive Touch Screen
@@ -33,10 +34,10 @@ TBD
 
 **Weekly timeline with specific measurable goals:**
 
-Week 1: Rethink project and any additions/subtractions
+**Week 1:** Rethink project and any additions/subtractions
 
-Week 2: Obtain materials and start working on code
+**Week 2:** Obtain materials and start working on code
 
-Week 3: Obtain help on code online/in person.
+**Week 3: **Obtain help on code online/in person.
 
-Week 4: Put it all together/workout flaws.
+**Week 4:** Put it all together/workout flaws.
