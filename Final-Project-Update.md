@@ -22,11 +22,17 @@ the sprite to move up, after you stop touching the screen the sprite will fall d
 **List of supplies:**
 
 1)Breadboard
+
 2)Arduino Uno
+
 3)2.8" TFT Touch Shield for Arduino with Resistive Touch Screen
+
 4)Wires
+
 5)Usb cable
+
 6)Soldering Gun
+
 7)Game case(to cover wires/board/uno board)
 
 **System diagram showing technical components and signal flow:**
