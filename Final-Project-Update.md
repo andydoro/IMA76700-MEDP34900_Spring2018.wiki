@@ -32,6 +32,7 @@ the sprite to move up, after you stop touching the screen the sprite will fall d
 TBD
 
 **Weekly timeline with specific measurable goals:**
+
 Week 1: Rethink project and any additions/subtractions
 
 Week 2: Obtain materials and start working on code
