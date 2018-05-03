@@ -4,9 +4,9 @@ The people who would enjoy this project would be those who like having plants in
 
 The time table will be:
 * April 26- prototype moisture reader
-* May 3- prototype lcd screen
-* May 10 - finalize placement of everything; solder onto board
-* May 17- build enclosure for project 
+* May 3- prototype lcd screen finalize placement of everything; solder onto board 
+* May 10 - build enclosure for project 
+* May 17- present
 
 The required materials will be:
 * arduino 
