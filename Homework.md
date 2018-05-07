@@ -54,6 +54,7 @@ Come to class prepared to provide an update on your project. **Bring in what you
 * [Yuie Wolf](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Proposal)
 * [Geetram's H.W](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project-Update)
 * [George's HW](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George-Week-12-HW)
+* [Zhi's HW](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/final-update)
 ## Week 11
 
 * Finalize your Final Project Proposal based on feedback from the class. Include a list of supplies needed, a 
