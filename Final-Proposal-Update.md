@@ -3,13 +3,13 @@ For my final project I am doing a snack dispenser. This snack dispenser will giv
 
 
 ## List Of Supplies 
-1)Arduino Uno
-2)Stepper motor
-3)LCD
-4)LED lights red and green
-5)3x4 Phone-style Matrix Keypad
-6)Cardboard 
-7)Glue gun 
+-Arduino Uno
+-Stepper motor
+-LCD
+-LED lights red and green
+-3x4 Phone-style Matrix Keypad
+-Cardboard 
+-Glue gun 
 
 ## Weekly Timeline
 
