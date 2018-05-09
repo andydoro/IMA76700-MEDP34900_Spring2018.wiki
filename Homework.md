@@ -16,6 +16,24 @@ These evaluations will be conducted online and are **anonymous**. Log in one of 
 * What would you add or remove from the course?
 * What kinds of supplies or resources would help you if they were available?
 
+## Week 14
+
+DO:
+ * Finish your final project!
+ * Document your final project!
+   * This post should be more polished than your typical homework post and follow the Documentation Guidelines. This means it should include:
+     * code     
+     * circuit diagrams
+     * technical diagrams
+     * an explanation of why you created your project and your thoughts about it
+     * video of your project working
+     * photos of your design process
+ * Add a link to your final documentation post below.
+   * Show us your final project!
+   * Bring your final project to class next week and be prepared to show and talk about it. Plan to spend about 5 minutes talking about your project. We'll spend a few minutes using/experiencing your project, and the rest of the time will be feedback/discussion. It's up to you whether you want to start with presenting your project or talking about it. 
+
+## Your Homework
+
 ## Week 13
 
 * User Testing: Bring in a working prototype of your final project that you can test with your classmates. We will spend next class user Testing each project in pairs and providing feedback. You should have some aspect of your final project working at this point. Come prepared with questions to ask your user testers to help get the kind of feedback you're looking for and address any issues you're having. 
