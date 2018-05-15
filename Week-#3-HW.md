@@ -40,13 +40,13 @@ void loop() {
 
     if (fadingState == false) {
 
-      // turn on the LED
+// turn on the LED
 
       for (int i = 0; i <= 255; i += 5) {
 
-        analogWrite(ledPin, i);
+       analogWrite(ledPin, i);
 
-        delay(fadingDelay);
+       delay(fadingDelay);
 
       }
 
