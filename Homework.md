@@ -116,6 +116,7 @@ Think of this as a simulation of your final project that exists in the playteste
   * Look at the links in [Resources](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Resources) for project ideas, circuit diagrams and code.
 
 ### Your Homework
+* [Malik](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project-Proposal)
 * [Bhurin](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Final-Project-Proposal)
 * [Geetram](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Geetrams-Final-Project)
 * [zhi](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Zhi-final-Project)
