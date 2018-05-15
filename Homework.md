@@ -219,7 +219,7 @@ Bring your final project to class next week and be prepared to show and talk abo
   * **include a link to a video of the project. otherwise, you will not get full credit**
 
 ### Your Homework
-* [Malik]https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-%235-HW)
+* [Malik](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-%235-HW)
 * [Yuie](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/hw5)
 * [George](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-HW-5)
 * Bhurin - [Homework 5](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-5)
