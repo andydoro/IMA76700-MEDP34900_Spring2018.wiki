@@ -67,7 +67,7 @@ Come to class prepared to provide an update on your project. **Bring in what you
 
 
 ### Your Homework
-*[Malik](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project-Week-12)
+* [Malik](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project-Week-12)
 * [Jean's HW](https://drive.google.com/file/d/1XNNUjlN36IfRCUNC08dugH6LAajWasMI/view?usp=sharing)
 * [Yuie Wolf](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Proposal)
 * [Geetram's H.W](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project-Update)
