@@ -314,6 +314,7 @@ Bring your final project to class next week and be prepared to show and talk abo
 * ZHI -[LED](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/zhi-LED) [video](https://www.youtube.com/watch?v=xfjIENgIWbY&feature=youtu.be&app=desktop)
 * Jason - [Homework](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week2-HW)
 * Jake - [Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/The-code-I-used-for-Homework-2) & [Video](https://www.youtube.com/watch?v=MNmiSFtK76I)
+* [Malik](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-%232-HW)
 ## Week 1
 
 * BUY
