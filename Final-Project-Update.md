@@ -102,11 +102,13 @@ TBD
 
 _**-Code**_
 <br>
-[Video of V1](https://youtu.be/4OwSMJ3dt_M)
+[Video of V1](https://www.youtube.com/watch?v=nwu3NNyqOF4)
 <br>
-[Video of V2](https://youtu.be/4OwSMJ3dt_M)
+[Video of V2](https://www.youtube.com/watch?v=MK0iLDnDKy4)
 ```C++
-### VERSION 1
+
+
+VERSION 1
 #include <UCMotor.h>
 #include <Servo.h>
 typedef struct MeModule
@@ -464,7 +466,10 @@ void readSensor(int device) {
   }
 }
 
-### VERSION 2
+
+
+
+VERSION 2
 #include <UCMotor.h>
 #include <Servo.h>
 #include "UCNEC.h"
@@ -863,7 +868,9 @@ void readSensor(int device) {
   }
 }
 
-**LCD SCREEN**
+
+
+LCD SCREEN
 * LCD pins- Arduino pins
  vss-gnd
  vdd-5v
@@ -878,7 +885,6 @@ void readSensor(int device) {
  A-5v
  K-gnd
 
- */
 #include <LiquidCrystal.h> 
 int Contrast=75;
  LiquidCrystal lcd(12, 11, 5, 4, 3, 2);  
