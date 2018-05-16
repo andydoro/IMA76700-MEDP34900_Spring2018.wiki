@@ -106,7 +106,7 @@ _**-Code**_
 <br>
 [Video of V2](https://youtu.be/4OwSMJ3dt_M)
 ```C++
-VERSION 1
+### VERSION 1
 #include <UCMotor.h>
 #include <Servo.h>
 typedef struct MeModule
@@ -464,7 +464,7 @@ void readSensor(int device) {
   }
 }
 
-VERSION 2
+### VERSION 2
 #include <UCMotor.h>
 #include <Servo.h>
 #include "UCNEC.h"
@@ -863,7 +863,7 @@ void readSensor(int device) {
   }
 }
 
-LCD SCREEN
+### LCD SCREEN
 * LCD pins- Arduino pins
  vss-gnd
  vdd-5v
