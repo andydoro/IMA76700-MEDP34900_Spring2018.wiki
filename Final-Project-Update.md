@@ -863,7 +863,7 @@ void readSensor(int device) {
   }
 }
 
-### LCD SCREEN
+**LCD SCREEN**
 * LCD pins- Arduino pins
  vss-gnd
  vdd-5v
