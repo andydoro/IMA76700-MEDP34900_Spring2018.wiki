@@ -183,6 +183,7 @@ Bring your final project to class next week and be prepared to show and talk abo
   * Create a new page on the wiki for your project idea and a link below. Come to class prepared to talk about your ideas and what inputs (sensors) and outputs (actuators) you'll be using.
 
 ### Your Homework
+* [Malik](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-%236-HW)
 * [Yuie](https://www.youtube.com/watch?v=mHT-ENQmCYo)
 * Bhurin - [Homework 6](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Homework-6)
 * George - [HW6](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George's-HW-6)
