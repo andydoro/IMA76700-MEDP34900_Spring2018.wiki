@@ -25,7 +25,7 @@ DO:
      * code     
      * circuit diagrams
      * technical diagrams
-     * an explanation of why you created your project and your thoughts about it
+     * a written explanation of why you created your project and your thoughts about it (a few paragraphs at least)
      * video of your project working
      * photos of your design process
  * Add a link to your final documentation post below.
