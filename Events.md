@@ -72,4 +72,6 @@ Downtown Brooklyn
 ## July
 
 ## July 20-22
-[Circle of HOPE](http://hope.net/)
+[Circle of HOPE](http://hope.net/)  
+Hotel Pennsylvania
+
