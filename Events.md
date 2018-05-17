@@ -68,3 +68,8 @@ TV Studio (HN436) & Blackbox (HN543)
 [NYU Game Center Student Showcase](https://gamecenter.nyu.edu/event/nyu-game-center-student-showcase-2018/)  
 2 Metrotech Center, 8/F  
 Downtown Brooklyn
+
+## July
+
+## July 20-22
+[Circle of HOPE](http://hope.net/)
