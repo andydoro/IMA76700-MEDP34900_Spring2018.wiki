@@ -60,7 +60,11 @@ HN544, IMA Grad Lab
 TV Studio (HN436) & Blackbox (HN543)
 
 ### May 15-16, 4-8pm
-[ITP Spring Show 2018](https://itp.nyu.edu/shows/spring2018/)
+[ITP Spring Show 2018](https://itp.nyu.edu/shows/spring2018/)  
+721 Broadway, 4/F
+
 
 ### May 17 6-10pm   
-[NYU Game Center Student Showcase](https://gamecenter.nyu.edu/event/nyu-game-center-student-showcase-2018/)
+[NYU Game Center Student Showcase](https://gamecenter.nyu.edu/event/nyu-game-center-student-showcase-2018/)  
+2 Metrotech Center, 8/F  
+Downtown Brooklyn
