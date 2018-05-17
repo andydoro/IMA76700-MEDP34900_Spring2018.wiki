@@ -30,9 +30,16 @@
 * [Programming Design Systems](https://programmingdesignsystems.com/)
 
 ## Local Hackerspaces
+check websites for open days!
 * [NYC Resistor](https://www.nycresistor.com/) - Gowanus
 * [Fat Cat Fab Lab](https://www.fatcatfablab.org/) - Greenwich Village
+* [Hack Manhattan](https://hackmanhattan.com/) - W 14th St
+* [Staten Island Makerspace](https://www.makerspace.nyc/) - Stapleton, Staten Island
 * [JC Fab Lab](http://jcfablab.com/) - Jersey City
+
+## Other Relevant Organizations
+* [Eyebeam](https://www.eyebeam.org/)
+* [New Lab](https://newlab.com/)
 
 ## Test Equipment
 * [multimeter](https://www.adafruit.com/?q=multimeter)
