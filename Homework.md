@@ -33,6 +33,7 @@ DO:
    * Bring your final project to class next week and be prepared to show and talk about it. Plan to spend about 5 minutes talking about your project. We'll spend a few minutes using/experiencing your project, and the rest of the time will be feedback/discussion. It's up to you whether you want to start with presenting your project or talking about it. 
 
 ### Your Homework
+* [Yuie](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project:-Soil-Moisture-Reader)
 
 ## Week 13
 
