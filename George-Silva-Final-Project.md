@@ -1,4 +1,4 @@
-##Final Code
+## Final Code:
 ```C++
 //Libraries
 #include <Adafruit_NeoPixel.h>  //Library to simplify interacting with the LED strand
