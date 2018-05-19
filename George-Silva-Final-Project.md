@@ -3,6 +3,9 @@
 Diagram I used from a similar project to help me correctly put together my own version.
 
 ![Circuit Project Picture](https://cdn.sparkfun.com/assets/learn_tutorials/4/7/0/diagram.jpg)
+## Video 
+[Music Reactive Neopixels](https://youtu.be/iv90uMp7ryw)
+
 ## Final Code:
 ```C++
 //Libraries
