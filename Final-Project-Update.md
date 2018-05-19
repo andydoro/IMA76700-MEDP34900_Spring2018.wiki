@@ -19,6 +19,18 @@ For my final project I would like to create an interactive robot car that can ei
 
 ## Project Plan
 
+**Weekly timeline with specific measurable goals:**
+
+**Week 1:** Rethink project and any additions/subtractions
+
+**Week 2:** Obtain materials and start working on code
+
+**Week 3:** Obtain help on code online/in person.
+
+**Week 4:** Put it all together/workout flaws.
+
+
+
 **List of supplies:**
 
 1)M3*30 Screws
@@ -84,21 +96,6 @@ For my final project I would like to create an interactive robot car that can ei
 31)USB Cable For Your Arduino/s
 
 (All parts can be found online on Amazon)
-
-
-**System diagram showing technical components and signal flow:**
-TBD
-
-
-**Weekly timeline with specific measurable goals:**
-
-**Week 1:** Rethink project and any additions/subtractions
-
-**Week 2:** Obtain materials and start working on code
-
-**Week 3:** Obtain help on code online/in person.
-
-**Week 4:** Put it all together/workout flaws.
 
 ### Project Work Pictures
 
