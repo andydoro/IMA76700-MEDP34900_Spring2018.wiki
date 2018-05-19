@@ -83,6 +83,8 @@ For my final project I would like to create an interactive robot car that can ei
 
 31)USB Cable For Your Arduino/s
 
+(All parts can be found online on Amazon)
+
 
 **System diagram showing technical components and signal flow:**
 TBD
