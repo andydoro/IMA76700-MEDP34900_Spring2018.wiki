@@ -102,6 +102,10 @@ TBD
 
 ### Project Work
 
+![](https://github.com/geetram/Midterm-Pics/blob/master/20180516_160215.jpg)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/20180516_160210%20(1).jpg)
+<br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/1.jpg)
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/2.jpg)
@@ -117,10 +121,6 @@ TBD
 ![](https://github.com/geetram/Midterm-Pics/blob/master/7.jpg)
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/8.jpg)
-<br>
-![](https://github.com/geetram/Midterm-Pics/blob/master/20180516_160215.jpg)
-<br>
-![](https://github.com/geetram/Midterm-Pics/blob/master/20180516_160210%20(1).jpg)
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/20180516_160315.jpg)
 <br>
