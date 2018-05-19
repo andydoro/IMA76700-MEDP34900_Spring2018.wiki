@@ -1,3 +1,8 @@
+## Circuit Diagram:
+
+Diagram I used from a similar project to help me correctly put together my own version.
+
+![Circuit Project Picture](https://cdn.sparkfun.com/assets/learn_tutorials/4/7/0/diagram.jpg)
 ## Final Code:
 ```C++
 //Libraries
