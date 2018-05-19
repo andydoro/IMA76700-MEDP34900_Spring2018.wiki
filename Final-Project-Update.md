@@ -131,7 +131,7 @@ For my final project I would like to create an interactive robot car that can ei
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/20180516_160359.jpg)
 <br>
-(Fritzing Diagram)
+## **(Fritzing Diagram)**
 
 _**-Code**_
 <br>
