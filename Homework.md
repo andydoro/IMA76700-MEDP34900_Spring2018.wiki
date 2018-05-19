@@ -34,6 +34,7 @@ DO:
 
 ### Your Homework
 * [Yuie](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project:-Soil-Moisture-Reader)
+* [George](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George-Silva-Final-Project)
 
 ## Week 13
 
