@@ -1,5 +1,6 @@
 ## Project Overview:
 My final project was a Music Reactive LED Hat with a Charlieplexed LED Screen. I created this project because I got inspiration from seeing these LED shirts which looked cool but I wanted that same tech in a hat. I also wanted it to only react to loud sounds/music so you can visually see a cool light show possible while at concerts or just walking around the bustling city at night. I wanted it to be small and wearable so you can easily take on and off and also accessorize with it.
+
 The core project of a music reactive led strip was completed but unfortunately I ran into a problem setting up my Charlieplexed LED screen. The [Assembled Feather HUZZAH w/ ESP8266 WiFi With Stacking Headers](https://www.adafruit.com/product/3213) 
 ## Circuit Diagram:
 
