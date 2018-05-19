@@ -100,7 +100,7 @@ TBD
 
 **Week 4:** Put it all together/workout flaws.
 
-### Project Work
+### Project Work Pictures
 
 ![](https://github.com/geetram/Midterm-Pics/blob/master/20180516_160215.jpg)
 <br>
@@ -134,6 +134,7 @@ TBD
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/20180516_160359.jpg)
 <br>
+(Fritzing Diagram)
 
 _**-Code**_
 <br>
@@ -500,6 +501,8 @@ void readSensor(int device) {
       break;
   }
 }
+
+
 
 
 
@@ -902,6 +905,9 @@ void readSensor(int device) {
       break;
   }
 }
+
+
+
 
 
 
