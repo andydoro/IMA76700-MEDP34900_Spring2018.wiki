@@ -4,6 +4,12 @@ My final project was a Music Reactive LED Hat with a Charlieplexed LED Screen. I
 The core project of a music reactive led strip was completed but unfortunately I ran into a problem setting up my Charlieplexed LED screen. The [Assembled Feather HUZZAH w/ ESP8266 WiFi With Stacking Headers](https://www.adafruit.com/product/3213) was unable to communicate with my computer because of a recent Windows software update. The CP2104 driver required to communicate with my Feather would not work properly. [Here is the problem posted on their forums.](https://www.silabs.com/community/interface/forum.topic.html/cp210x_driver_v101-91Gl) The workaround fix never worked for me so I was unable to use the Feather with the Charlieplexed screen to fully complete the project.
 
 This project would have been easier on me if I didn't run into that software issue in mid development. Running into differing voltages for parts and micro controllers was also a bit nerve racking because I didn't really understand how to properly use a level-shifter to fix my issue. Overall this project was fun but difficult to execute because I didn't fully research how to go about this project and the parts that I could have potentially used.
+
+## Parts intended to use but had to cut
+
+[Adafruit 15x7 CharliePlex LED Matrix FeatherWing - Cool White](https://www.adafruit.com/product/3138)
+[Assembled Feather HUZZAH w/ ESP8266 WiFi With Stacking Headers](https://www.adafruit.com/product/3213)
+
 ## Circuit Diagram:
 
 Diagram I used from a similar project to help me correctly put together my own version.
