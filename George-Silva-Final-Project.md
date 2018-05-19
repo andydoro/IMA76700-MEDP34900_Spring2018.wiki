@@ -7,6 +7,7 @@ This project would have been easier on me if I didn't run into that software iss
 ## Circuit Diagram:
 
 Diagram I used from a similar project to help me correctly put together my own version.
+I used a normal Arduino instead of the intended Featherwing because of a software issue.
 
 ![Circuit Project Picture](https://cdn.sparkfun.com/assets/learn_tutorials/4/7/0/diagram.jpg)
 ## Video 
