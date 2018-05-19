@@ -6,7 +6,7 @@
 
 * [Video](https://www.youtube.com/watch?v=Lcd3NV2x8TM) of the LCD screen working
 * [Video](https://www.youtube.com/watch?v=Uo4KgxXsDdU) of the soil moisture working
-* [Video]() of the completed project
+* [Video](https://www.youtube.com/watch?v=ikNdsfKVbxU) of the completed project
 
 Fritizing diagram:
 ![](https://github.com/yuiewolf/images/blob/master/finalwolf.png)
