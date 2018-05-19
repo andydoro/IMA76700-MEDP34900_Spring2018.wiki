@@ -36,7 +36,7 @@ DO:
 * [Yuie](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project:-Soil-Moisture-Reader)
 * [George](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George-Silva-Final-Project)
 * [Monica](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-Romero's-Final-Project)
-*[Geetram](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project-Update)
+* [Geetram](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project-Update)
 ## Week 13
 
 * User Testing: Bring in a working prototype of your final project that you can test with your classmates. We will spend next class user Testing each project in pairs and providing feedback. You should have some aspect of your final project working at this point. Come prepared with questions to ask your user testers to help get the kind of feedback you're looking for and address any issues you're having. 
