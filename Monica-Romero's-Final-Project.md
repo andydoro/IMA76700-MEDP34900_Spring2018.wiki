@@ -17,7 +17,7 @@ When I was making this project I was not sure if I would use a servo or a steppe
 ![](https://github.com/Monicar333/Monicar/blob/master/IMG_1068.jpg)
 ![](https://github.com/Monicar333/Monicar/blob/master/IMG_1067.jpg)
 
-##Videos:
+## Videos:
 * [Video](https://www.youtube.com/watch?v=0SnBE2ZK6bc) This is of the inside of the Snack Dispenser. 
 * [Video](https://www.youtube.com/watch?v=Mj1_4XfgHeM) This is of the outside of the Snack Dispenser. 
 
