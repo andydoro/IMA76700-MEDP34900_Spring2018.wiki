@@ -8,6 +8,7 @@ This project would have been easier on me if I didn't run into that software iss
 ## Parts intended to use but had to cut
 
 [Adafruit 15x7 CharliePlex LED Matrix FeatherWing - Cool White](https://www.adafruit.com/product/3138)
+
 [Assembled Feather HUZZAH w/ ESP8266 WiFi With Stacking Headers](https://www.adafruit.com/product/3213)
 
 ## Circuit Diagram:
