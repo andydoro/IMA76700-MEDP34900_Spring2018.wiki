@@ -137,7 +137,7 @@ For my final project I would like to create an interactive robot car that can ei
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/diagram2.jpg)
 <br>
-![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin3.jpg)
+![](https://github.com/geetram/Midterm-Pics/blob/master/diagram3.JPG)
 <br>
 ![](https://github.com/geetram/Midterm-Pics/blob/master/diagram3.JPG)
 <br>
