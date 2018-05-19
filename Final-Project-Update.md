@@ -133,6 +133,26 @@ For my final project I would like to create an interactive robot car that can ei
 <br>
 ## **(Fritzing Diagram)**
 
+![](https://github.com/geetram/Midterm-Pics/blob/master/diagram1.jpg)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/diagram2.jpg)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/Midterm%20Fin3.jpg)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/diagram3.JPG)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/diagram4.JPG)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/diagram5.JPG)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/diagram6.JPG)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/diagram7.JPG)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/diagram8.JPG)
+<br>
+![](https://github.com/geetram/Midterm-Pics/blob/master/diagram9.JPG)
+
 _**-Code**_
 <br>
 [Video of V1](https://www.youtube.com/watch?v=nwu3NNyqOF4)
