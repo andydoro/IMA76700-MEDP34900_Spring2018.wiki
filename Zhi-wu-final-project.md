@@ -1,5 +1,5 @@
-## Project Overview: 
-    My final project was a portable gaming device with interactive sound. I want to create a cool touch screen game where is i can bring with me when i go outside. Unfortunately, I want it to make a ultra sonic sensor connecting to a buzz to play music but i couldn't get any coding working. So ,therefore a buzz sound was replaced. This buzz sound can key you off the screen when you're too close to the touch screen. The TFT LCD screen in connected to the mega uno , originally i want the buzz sounding to work with the flappy bird, But there was also problems with the coding. This is why i choose two uno for this portable screen interact. My ultimate goal is to make this flappy bird game have a sounding system. At first i tried many coding of the flappy bird , but none of the coding worked. finally i found one coding resources that actually worked. In the coding, i couldn't change some of the important aspect of the game, like the bird it self ,or the color of the background. It was more complex than i expected. I changed some of the words and color of the words in the game, so i make the game more mean or funnier. Anyone can play this game with an USB cable or without , because i added a battery around the board. 
+## Project Overview: ##
+My final project was a portable gaming device with interactive sound. I want to create a cool touch screen game where is i can bring with me when i go outside. Unfortunately, I want it to make a ultra sonic sensor connecting to a buzz to play music but i couldn't get any coding working. So ,therefore a buzz sound was replaced. This buzz sound can key you off the screen when you're too close to the touch screen. The TFT LCD screen in connected to the mega uno , originally i want the buzz sounding to work with the flappy bird, But there was also problems with the coding. This is why i choose two uno for this portable screen interact. My ultimate goal is to make this flappy bird game have a sounding system. At first i tried many coding of the flappy bird , but none of the coding worked. finally i found one coding resources that actually worked. In the coding, i couldn't change some of the important aspect of the game, like the bird it self ,or the color of the background. It was more complex than i expected. I changed some of the words and color of the words in the game, so i make the game more mean or funnier. Anyone can play this game with an USB cable or without , because i added a battery around the board. 
 
 **List of supplies:**
 
@@ -13,4 +13,9 @@ small bread board
 
 Buzzer
 
-Ultrasonic senor 
+Ultrasonic sensor 
+
+
+## Circuit Diagram:
+![pic](https://drive.google.com/file/d/1PJfDzqu5GSAaFkz9v4SYqP3uCcTVhf7_/view?usp=sharing)
+
