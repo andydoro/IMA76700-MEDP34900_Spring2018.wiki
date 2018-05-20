@@ -37,6 +37,7 @@ DO:
 * [George](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George-Silva-Final-Project)
 * [Monica](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-Romero's-Final-Project)
 * [Geetram](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project)
+* [Lyle](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/LED-Cube-Final) [Code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/FINAL:-LED-Cube-Code)
 ## Week 13
 
 * User Testing: Bring in a working prototype of your final project that you can test with your classmates. We will spend next class user Testing each project in pairs and providing feedback. You should have some aspect of your final project working at this point. Come prepared with questions to ask your user testers to help get the kind of feedback you're looking for and address any issues you're having. 
@@ -77,6 +78,7 @@ Come to class prepared to provide an update on your project. **Bring in what you
 * [George's HW](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George-Week-12-HW)
 * [Zhi's HW](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/final-update)
 * [Monica's Hw](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Proposal-Update)
+
 ## Week 11
 
 * Finalize your Final Project Proposal based on feedback from the class. Include a list of supplies needed, a 
