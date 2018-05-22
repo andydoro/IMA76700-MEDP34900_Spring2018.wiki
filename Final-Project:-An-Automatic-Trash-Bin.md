@@ -42,11 +42,11 @@ Video of [working project]()
 
     duration = pulseIn(echoPin, HIGH);
 
-    // Distance is half the duration devided by 29.1 (from datasheet)
+    // Distance 
 
     distance = (duration/2) / 29.1;
 
-    // if distance less than 0.5 meter and more than 0 (0 or less means over range) 
+    // if distance less than 0.5 meter and more than 0 (0 or fewer means over range) 
 
     if (distance <= 50 && distance >= 0) {
 
@@ -61,7 +61,7 @@ Video of [working project]()
 
     }
 
-    // Waiting 60 ms won't hurt any one
+    // Wait duration of 60 
 
     delay(60);
 
