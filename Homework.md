@@ -79,6 +79,7 @@ Come to class prepared to provide an update on your project. **Bring in what you
 * [George's HW](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/George-Week-12-HW)
 * [Zhi's HW](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/final-update)
 * [Monica's Hw](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Proposal-Update)
+* [Bhurin's Final Project](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Final-Project-Code)
 
 ## Week 11
 
