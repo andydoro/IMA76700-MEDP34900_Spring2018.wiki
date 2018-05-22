@@ -1,3 +1,11 @@
+The first idea of the final project was geared to making the heart rate monitor a driver that would dictate the pace and feel of a performance. While testing the monitor, I found that it was more interesting to watch a user try to activate and accelerate their heart rate, especially in a short amount of time. 
+
+Thinking of that, I shifted the final project to become an interactive performance where an invited user was to wear the heart rate monitor and try to accelerate their heart rate. The heart rate was tied to the speed of a video that was being projected for the user. Their heart rate beats per minute were also displayed to give a reference point of their acceleration.
+
+While the user actively engaged with the video and heart rate monitor, they were being recorded. The recording would be played at the end to reveal their ridiculous movements.
+
+***
+
 I'll be using the Feather 32u4 with the RFM69HCW radio as the transceiver and receiver. Attached to the transceiver is the heart rate sensor and three buttons. 
 
 The transceiver will be sending the following data: heart rate, heart pulse (based on it peaking above a threshold), button state A, button state B and button state C. 
