@@ -15,7 +15,7 @@ Servo Arm and piece of board to make it longer
 A trash bin made from cardboard or any other already made bin
 
 # Photos and Diagrams:
-![](Fritzing Diagram)
+
 # Video:
 
 Video of [working project]()
