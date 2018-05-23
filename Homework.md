@@ -42,6 +42,7 @@ DO:
 * [Bhurin's Final Project](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Final-Project-Code)
 * [Malik](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project:-An-Automatic-Trash-Bin)
 * Jean https://docs.google.com/document/d/1xDlIQ5p19kA1qbInmYfgzOAJ-rYthDDwcXmraZUivXc/edit?usp=sharing
+https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project-Report---jean-Lee
 ## Week 13
 
 * User Testing: Bring in a working prototype of your final project that you can test with your classmates. We will spend next class user Testing each project in pairs and providing feedback. You should have some aspect of your final project working at this point. Come prepared with questions to ask your user testers to help get the kind of feedback you're looking for and address any issues you're having. 
