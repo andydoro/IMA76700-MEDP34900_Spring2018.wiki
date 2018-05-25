@@ -27,3 +27,7 @@ https://www.jameco.com/Jameco/Products/ProdDS/2218847KitInstructions.pdf
 
 My Process is documented in the link below. (scroll down)
 https://docs.google.com/document/d/1xDlIQ5p19kA1qbInmYfgzOAJ-rYthDDwcXmraZUivXc/edit
+
+MY VIDEO! OMG I BUILT IT AND IT WORKS. (unfortunately, i built it a bit carelessly from the start so the code was sample code) 
+
+[https://youtu.be/56zEY7eB7sM](https://youtu.be/56zEY7eB7sM)
