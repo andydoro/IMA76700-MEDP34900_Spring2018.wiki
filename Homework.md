@@ -293,7 +293,7 @@ Bring your final project to class next week and be prepared to show and talk abo
 * Sarah - [Homework 3](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/%5BSarah-Reysen%5D-Homework-3)
 * Yuie - [Interactive exercise code](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Week-3-Homework)
 * Monica - [Homework 3](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Monica-Homework)
-* Jean - [homework 3] (https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Homework-Three)
+* Jean - [homework 3](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Homework-Three)
 * Nicky - [HW 3 Code](https://github.com/nynz/arduino-coursework/blob/master/HW%203%20Code%20:%20Joystick) [Video](https://youtu.be/vs0w93YCxqk)
 
 ## Week 2
