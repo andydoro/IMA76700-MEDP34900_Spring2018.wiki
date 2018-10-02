@@ -41,8 +41,8 @@ DO:
 * [zhi](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Zhi-wu-final-project)
 * [Bhurin's Final Project](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Bhurin-Sead-Final-Project-Code)
 * [Malik](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project:-An-Automatic-Trash-Bin)
-* Jean https://docs.google.com/document/d/1xDlIQ5p19kA1qbInmYfgzOAJ-rYthDDwcXmraZUivXc/edit?usp=sharing
-https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project-Report---jean-Lee
+* [Jean](https://docs.google.com/document/d/1xDlIQ5p19kA1qbInmYfgzOAJ-rYthDDwcXmraZUivXc/edit?usp=sharing)
+[Final Project Report](https://github.com/andydoro/IMA76700-MEDP34900_Spring2018/wiki/Final-Project-Report---jean-Lee)
 * [Nicky] [WriteUp](https://docs.google.com/document/d/19sSJ1W97r13inKrEHc0r7CEFmsvvW44f09eSbe38LUU/edit?usp=sharing)  [Code](https://github.com/nynz/arduino-coursework/blob/master/Animatronic%20Tail%20code) [Vid 1](https://youtu.be/aZAlrcDuvxg) [vid 2](https://www.youtube.com/watch?v=TQhVeRfqNSQ)
 ## Week 13
 
