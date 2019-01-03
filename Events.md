@@ -6,12 +6,6 @@ listing of interesting and relevant events and exhibitions
 [Dreamhouse](http://www.melafoundation.org/directions.htm)  
 light and sound installation 
 
-## January
-
-### January 10 - February 16
-[Tatsuo Miyajima: Innumerable Life / Buddha](https://www.lissongallery.com/exhibitions/tatsuo-miyajima-innumerable-life-buddha)  
-[Lisson Gallery](https://www.lissongallery.com/), Chelsea 
-
 ## February
 
 ### Feb 1, 7pm
